@@ -1,15 +1,15 @@
 {
   "commands_menu_configured": true,
   "commands_menu_scope_cleared": true,
-  "last_heartbeat": "2026-11-28T16:01:04.895695+00:00",
+  "last_heartbeat": "2026-11-28T20:15:42.353798+00:00",
   "last_run": {
     "checked_repositories": 9,
-    "completed_at": "2026-11-28T16:01:04.895695+00:00",
+    "completed_at": "2026-11-28T20:15:42.353798+00:00",
     "errors": [],
     "event": "workflow_dispatch",
     "notifications_sent": 1,
-    "run_id": "46162854746",
-    "started_at": "2026-11-28T16:00:56.713412+00:00",
+    "run_id": "46185435354",
+    "started_at": "2026-11-28T20:15:32.896863+00:00",
     "updates_processed": 0
   },
   "release_watch": {
@@ -31,6 +31,27 @@
         "eligible": true,
         "fingerprint_version": 2,
         "message_id": 193,
+        "notified": false
+      }
+    },
+    "itsPLK/ps5-payload-manager": {
+      "461830936": {
+        "body": "features ux improvements go home after autoload : added an optional go home after autoload setting, disabled by default. about 3 seconds after all payloads load successfully, payload manager goes to the ps5 home screen and the browser closes. it only applies when payload manager opened the browser itself, and the browser stays open if any payload fails or is skipped 145 new language hungarian thanks to isty1974 bug fixes unreadable payload folders : a single unreadable payload folder for example on a damaged storage block no longer empties the payload list, breaks autoload, or makes installs fail with failed to scan installed slots . such folders are now skipped and named in the logs 151, 168 payloads after elfldr in autoload : payloads launched right after elfldr in the autoload sequence no longer fail with 0 bytes sent . launching elfldr replaces the running loader, and payload manager now retries the connection for up to 5 seconds while the new one starts 154 web server health check : payload manager now checks every few seconds that its web server still responds and restarts it if it doesn t, including when it failed to start earlier. this should fix rare cases where it stayed unreachable, for example after waking from rest mode until the network was toggled 166 wake-up notification : fixed an extra server restart and an ip: 0.0.0.0 notification while the network reconnects after rest mode updates pinned in get payloads : payloads with an available update are pinned to the top of get payloads again in every sort mode. this was lost in v0.6.0 165, 162, thanks to dang3rzone documentation added an autoload section to the readme explaining delays and where to place elfldr in the sequence how to update you do not need to manually download or replace your original pldmgr.elf file simply install the update directly within the payload manager app from the repository the updated version will automatically launch on every subsequent startup, regardless of whether you load the old or new .elf file initially",
+        "body_length": 2035,
+        "bullets": [
+          "go home after autoload : added an optional go home after autoload setting, disabled by default. about 3 seconds after all payloads load successfully, payload manager goes to the ps5 home screen and the browser closes. it only applies when payload manager opened the browser itself, and the browser stays open if any payload fails or is skipped 145",
+          "hungarian thanks to isty1974",
+          "unreadable payload folders : a single unreadable payload folder for example on a damaged storage block no longer empties the payload list, breaks autoload, or makes installs fail with failed to scan installed slots . such folders are now skipped and named in the logs 151, 168",
+          "payloads after elfldr in autoload : payloads launched right after elfldr in the autoload sequence no longer fail with 0 bytes sent . launching elfldr replaces the running loader, and payload manager now retries the connection for up to 5 seconds while the new one starts 154",
+          "web server health check : payload manager now checks every few seconds that its web server still responds and restarts it if it doesn t, including when it failed to start earlier. this should fix rare cases where it stayed unreachable, for example after waking from rest mode until the network was toggled 166",
+          "wake-up notification : fixed an extra server restart and an ip: 0.0.0.0 notification while the network reconnects after rest mode",
+          "updates pinned in get payloads : payloads with an available update are pinned to the top of get payloads again in every sort mode. this was lost in v0.6.0 165, 162, thanks to dang3rzone",
+          "added an autoload section to the readme explaining delays and where to place elfldr in the sequence"
+        ],
+        "digest": "8538a6adcb1d1d92d7e75cab3edf6a4ec9615a20980792f0bb71a80d0c78d8a9",
+        "eligible": true,
+        "fingerprint_version": 2,
+        "message_id": 194,
         "notified": false
       }
     }
@@ -172,7 +193,8 @@
       "334082759",
       "332813968",
       "316691806",
-      "316164583"
+      "316164583",
+      "461830936"
     ],
     "itsPLK/ps5-webkit-autoloader": [
       "454874663",
