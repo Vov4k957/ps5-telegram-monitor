@@ -1,18 +1,40 @@
 {
   "commands_menu_configured": true,
   "commands_menu_scope_cleared": true,
-  "last_heartbeat": "2026-11-25T10:39:20.017965+00:00",
+  "last_heartbeat": "2026-11-28T16:01:04.895695+00:00",
   "last_run": {
     "checked_repositories": 9,
-    "completed_at": "2026-11-25T10:39:20.017965+00:00",
+    "completed_at": "2026-11-28T16:01:04.895695+00:00",
     "errors": [],
     "event": "workflow_dispatch",
-    "notifications_sent": 0,
-    "run_id": "45597019707",
-    "started_at": "2026-11-25T10:39:15.568178+00:00",
+    "notifications_sent": 1,
+    "run_id": "46162854746",
+    "started_at": "2026-11-28T16:00:56.713412+00:00",
     "updates_processed": 0
   },
-  "release_watch": {},
+  "release_watch": {
+    "Darkatek7/PS5SD": {
+      "461675214": {
+        "body": "ps5sd 1.8.6 refuses a run at once when its loras would leave too little memory, and gives models the info page that loras have, with example pictures whose settings go into the create tab issue 26 a run whose loras leave too little memory on a quantized model a gguf, or a checkpoint loaded with --type a lora stays in memory next to the weights for the whole run. krea 2 turbo q4 k m 7.2 gb with a lora of 1.56 gb left 3.26 gib, and ps5sd ended in the first step without a log line the model s weights and its loras must now leave 4 gib of the console s memory. a run that would not does not start: the job fails at once with out of memory and a message with the sizes, for example with this model, loras of up to 0.7 gb together fit . it is not tried again the hint under generate says the same before the run, and post ps5sd v1 app fit takes the run s loras on the console, krea 2 with the 1.56 gb lora failed within 2 s and the title went on. two loras, 0.70 gb together and just under the limit, ran at 1024x1024 in 8 steps 166 s . an sdxl checkpoint loaded as q8 0 and flux.2 klein 9b ran with their loras info for models info in a model s menu models tab, installed shows the description, the base model, the link to its civitai or hugging face page, pictures made with it, and your notes. it is kept next to the model s main file as name.json and name.preview.png , as a lora s is. deleting the model deletes both look up online asks hugging face for a model from the catalog the description is its model card and civitai for any other file, by its sha-256. on the console, z-image turbo came from hugging face in 0.5 s; a 6.94 gb sdxl checkpoint took 102 s, nearly all of it for the hash a model downloaded from a civitai or hugging face link gets its info on its own when the download ends the list shows a model s preview picture example pictures press a picture in info, of a model or of a lora, to see what it was made with: the prompt, steps, cfg, sampler, seed and size, when civitai says. a mature picture stays blurred until you press it once. then use its settings puts the prompt and the settings into the create tab, as use all does for your own images. a model s picture loads that model first. loras that the picture used and that are installed go in too; the message names the ones that are not, and a sampler that sd.cpp does not have make it the preview keeps the picture on the console as the model s or the lora s picture save the picture saves civitai s whole picture on the device you browse with the api has the new routes get post ps5sd v1 app models info , get post ps5sd v1 app models preview , post ps5sd v1 app models lookup and post ps5sd v1 app loras preview ; api.md has them install update from the homebrew store, or unpack ppsa99576.zip into data homebrew and let shadowmountplus scan next roadmap.md",
+        "body_length": 2841,
+        "bullets": [
+          "the model s weights and its loras must now leave 4 gib of the console s memory. a run that would not does not start: the job fails at once with out of memory and a message with the sizes, for example with this model, loras of up to 0.7 gb together fit . it is not tried again",
+          "the hint under generate says the same before the run, and post ps5sd v1 app fit takes the run s loras",
+          "look up online asks hugging face for a model from the catalog the description is its model card and civitai for any other file, by its sha-256. on the console, z-image turbo came from hugging face in 0.5 s; a 6.94 gb sdxl checkpoint took 102 s, nearly all of it for the hash",
+          "a model downloaded from a civitai or hugging face link gets its info on its own when the download ends",
+          "the list shows a model s preview picture",
+          "use its settings puts the prompt and the settings into the create tab, as use all does for your own images. a model s picture loads that model first. loras that the picture used and that are installed go in too; the message names the ones that are not, and a sampler that sd.cpp does not have",
+          "make it the preview keeps the picture on the console as the model s or the lora s picture",
+          "save the picture saves civitai s whole picture on the device you browse with"
+        ],
+        "digest": "0e4dfcaa1a056a3d4842f797b24e92e3d503ce3ba28885405d083f890ce3ab67",
+        "eligible": true,
+        "fingerprint_version": 2,
+        "message_id": 193,
+        "notified": false
+      }
+    }
+  },
   "repositories": {
     "Darkatek7/PS5SD": [
       "454428848",
@@ -44,7 +66,8 @@
       "422691647",
       "422665516",
       "422642430",
-      "422599021"
+      "422599021",
+      "461675214"
     ],
     "EchoStretch/kstuff-lite": [
       "392541028",
