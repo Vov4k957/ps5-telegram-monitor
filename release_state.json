@@ -1,15 +1,15 @@
 {
   "commands_menu_configured": true,
   "commands_menu_scope_cleared": true,
-  "last_heartbeat": "2026-11-28T20:15:42.353798+00:00",
+  "last_heartbeat": "2026-11-29T15:17:28.825207+00:00",
   "last_run": {
     "checked_repositories": 9,
-    "completed_at": "2026-11-28T20:15:42.353798+00:00",
+    "completed_at": "2026-11-29T15:17:28.825207+00:00",
     "errors": [],
     "event": "workflow_dispatch",
     "notifications_sent": 1,
-    "run_id": "46185435354",
-    "started_at": "2026-11-28T20:15:32.896863+00:00",
+    "run_id": "46277540455",
+    "started_at": "2026-11-29T15:17:17.532206+00:00",
     "updates_processed": 0
   },
   "release_watch": {
@@ -31,6 +31,27 @@
         "eligible": true,
         "fingerprint_version": 2,
         "message_id": 193,
+        "notified": false
+      },
+      "462442294": {
+        "body": "ps5sd 1.9.0 keeps the models and loras on the ps5 s m.2 ssd or a usb drive, and moves them there with one button models and loras on another drive the console s own storage fills fast: the catalog alone is over 100 gb. the models and the loras can now live on the ps5 s extended storage the m.2 ssd, mnt ext0 or mnt ext1 or on a usb drive mnt usb0 to usb7 , exfat in settings, under storage , models and loras says where they are. each other drive has move models and loras here . it says how much moves, how much is free there and about how long it takes, and asks first the model is unloaded while they move, and the page shows the progress with cancel . each file is copied through the bundled ftpsrv and checked. only then does the title use the new folders and delete the old copies. the model then loads again a failure, a cancel or a close of the title while the files are copied leaves everything where it was. copies that are done stay on the drive, and the next move skips them downloads and uploads go to the drive the models are on, and free on ... in get more is that drive s room if the drive is gone when the title starts a usb drive unplugged , the model list is empty, downloads wait, and nothing is written to the empty mount point. plug it in and press refresh , or move to another drive: nothing is copied then, and the title uses that drive s folders during a move, switches, downloads, uploads and changes to models and loras are refused. a move does not start while an image job, a download, a switch or an upload runs the api has get post delete ps5sd v1 app storage move , and get ps5sd v1 app storage names the drives and where the models are; api.md has them measured on the console the title reads models from the m.2 as fast as from its own storage, about 1.7 gb s the test console s models and loras, 216 files and 152.7 gb, moved to the m.2 in about 12 minutes 150 to 300 mb s . the console s free space went from 20.3 gb to 203.7 gb. a move back to the console runs at about 85 mb s krea 2 turbo and a lora loaded from the m.2, and downloads, uploads and deletes went there. after a restart the title came up with the models on the m.2 a move to a usb drive has not been tested. a usb stick reads much slower than the m.2 about 90 mb s , so a large model takes longer to load from it going back to an older release an update to 1.9.0 keeps the models where they are, on the console. a release before 1.9.0 does not know storage.txt : if you go back to one after a move, its model list is empty. the files stay safe on the drive. install 1.9.0 again, or move them back to the console before you go back install update from the homebrew store, or unpack ppsa99576.zip into data homebrew and let shadowmountplus scan next roadmap.md",
+        "body_length": 2761,
+        "bullets": [
+          "in settings, under storage , models and loras says where they are. each other drive has move models and loras here . it says how much moves, how much is free there and about how long it takes, and asks first",
+          "the model is unloaded while they move, and the page shows the progress with cancel . each file is copied through the bundled ftpsrv and checked. only then does the title use the new folders and delete the old copies. the model then loads again",
+          "a failure, a cancel or a close of the title while the files are copied leaves everything where it was. copies that are done stay on the drive, and the next move skips them",
+          "downloads and uploads go to the drive the models are on, and free on ... in get more is that drive s room",
+          "if the drive is gone when the title starts a usb drive unplugged , the model list is empty, downloads wait, and nothing is written to the empty mount point. plug it in and press refresh , or move to another drive: nothing is copied then, and the title uses that drive s folders",
+          "during a move, switches, downloads, uploads and changes to models and loras are refused. a move does not start while an image job, a download, a switch or an upload runs",
+          "the title reads models from the m.2 as fast as from its own storage, about 1.7 gb s",
+          "the test console s models and loras, 216 files and 152.7 gb, moved to the m.2 in about 12 minutes 150 to 300 mb s . the console s free space went from 20.3 gb to 203.7 gb. a move back to the console runs at about 85 mb s",
+          "krea 2 turbo and a lora loaded from the m.2, and downloads, uploads and deletes went there. after a restart the title came up with the models on the m.2",
+          "a move to a usb drive has not been tested. a usb stick reads much slower than the m.2 about 90 mb s , so a large model takes longer to load from it"
+        ],
+        "digest": "67a882981c8fdd2163ae43cf7bdeba0c3d3bf0fac7380d679a7eeb397403c6a4",
+        "eligible": true,
+        "fingerprint_version": 2,
+        "message_id": 195,
         "notified": false
       }
     },
@@ -88,7 +109,8 @@
       "422665516",
       "422642430",
       "422599021",
-      "461675214"
+      "461675214",
+      "462442294"
     ],
     "EchoStretch/kstuff-lite": [
       "392541028",
