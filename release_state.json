@@ -1,15 +1,15 @@
 {
   "commands_menu_configured": true,
   "commands_menu_scope_cleared": true,
-  "last_heartbeat": "2026-11-30T09:44:27.875258+00:00",
+  "last_heartbeat": "2026-11-30T14:55:29.235981+00:00",
   "last_run": {
     "checked_repositories": 9,
-    "completed_at": "2026-11-30T09:44:27.875258+00:00",
+    "completed_at": "2026-11-30T14:55:29.235981+00:00",
     "errors": [],
     "event": "workflow_dispatch",
     "notifications_sent": 1,
-    "run_id": "46393347008",
-    "started_at": "2026-11-30T09:44:17.701747+00:00",
+    "run_id": "46444323350",
+    "started_at": "2026-11-30T14:55:23.856160+00:00",
     "updates_processed": 0
   },
   "release_watch": {
@@ -131,6 +131,16 @@
         "eligible": true,
         "fingerprint_version": 2,
         "message_id": 194,
+        "notified": false
+      },
+      "463520035": {
+        "body": "",
+        "body_length": 0,
+        "bullets": [],
+        "digest": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "eligible": true,
+        "fingerprint_version": 2,
+        "message_id": 198,
         "notified": false
       }
     }
@@ -276,7 +286,8 @@
       "332813968",
       "316691806",
       "316164583",
-      "461830936"
+      "461830936",
+      "463520035"
     ],
     "itsPLK/ps5-webkit-autoloader": [
       "454874663",
