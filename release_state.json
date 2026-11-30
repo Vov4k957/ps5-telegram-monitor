@@ -1,15 +1,15 @@
 {
   "commands_menu_configured": true,
   "commands_menu_scope_cleared": true,
-  "last_heartbeat": "2026-11-29T18:49:25.550661+00:00",
+  "last_heartbeat": "2026-11-30T09:44:27.875258+00:00",
   "last_run": {
     "checked_repositories": 9,
-    "completed_at": "2026-11-29T18:49:25.550661+00:00",
+    "completed_at": "2026-11-30T09:44:27.875258+00:00",
     "errors": [],
     "event": "workflow_dispatch",
     "notifications_sent": 1,
-    "run_id": "46297368385",
-    "started_at": "2026-11-29T18:49:14.841936+00:00",
+    "run_id": "46393347008",
+    "started_at": "2026-11-30T09:44:17.701747+00:00",
     "updates_processed": 0
   },
   "release_watch": {
@@ -78,6 +78,39 @@
         "fingerprint_version": 2,
         "message_id": 196,
         "notified": false
+      },
+      "463161868": {
+        "body": "ps5sd 1.11.0 adds enhance: the text encoder of the loaded model writes a full prompt from a few words issue 27 enhance enhance under the prompt turns a cat on a roof into a paragraph with the cat, the roof, the light, the colours and the composition. the text goes into the prompt box, where you can change it; no image starts by itself it needs no model of its own. the text encoders of z-image, flux.2 klein 4b, flux.3 klein and krea 2 are whole language models qwen3 4b and qwen3-vl 4b , and the loaded one writes. nothing is downloaded and nothing leaves the console it takes about half a minute the text is a job in the queue: it waits while an image is made, and stop ends it undo gives your prompt back. enhance once more writes another version of your prompt words in quotation marks stay letter for letter, so a sign that says open keeps its sign. lora and lora:name stay as typed the answer is in english, whatever language your prompt is in the button shows only while the loaded model can write z-image turbo, flux.2 klein 4b its text encoder: qwen3 4b; enhance: yes flux.3 klein, krea 2 its text encoder: qwen3-vl 4b; enhance: yes flux.2 klein 9b its text encoder: qwen3 8b; enhance: not yet: its file has an output head of its own moss-image its text encoder: qwen3.5 9b; enhance: not yet: an output head and a tokenizer of its own anima its text encoder: qwen3 0.6b base; enhance: no: a base model, which continues text and answers no chat sdxl, sd 1.5 its text encoder: clip; enhance: no: not a language model models.md has the details text through the api post sdcpp v1 txt gen gives the same engine to other programs: a chat messages , max tokens , temperature , top p and seed . the answer is a job of the kind txt gen in the queue of the images, and get sdcpp v1 capabilities says in text generation whether the loaded model can write. api.md has the request measured on the console krea 2 turbo a prompt from enhance: 73 to 108 tokens in 24 to 38 s z-image turbo a prompt from enhance: 87 to 104 tokens in 26 to 38 s flux.2 klein 4b a prompt from enhance: 83 to 105 tokens in 25 to 39 s flux.3 klein a prompt from enhance: 88 to 105 tokens in 26 to 36 s the encoders write about 3 tokens a second. a long chat is slower, since the whole chat is computed again for each token: 0.9 tokens a second at 1000 tokens images between text jobs were as before, and as much memory was free after an image with a text job before it as without one a text encoder that is not quantized works too: comfy-org s qwen 3 4b.safetensors 8 gb took 60 s for a prompt known limits the tv says ready for prompts while a prompt is being written a page that was open before the update should be loaded again found while testing, and the same in 1.10.0: krea 2 with two loras of 0.7 gb together at 1024x1024 can fail with out of memory right after a start, although the hint says they fit. one lora runs. console.md has the runs install update from the homebrew store, or unpack ppsa99576.zip into data homebrew and let shadowmountplus scan next roadmap.md: a description of a picture with the same engine issue 14 , and a text encoder on another machine issue 29",
+        "body_length": 3158,
+        "bullets": [
+          "it needs no model of its own. the text encoders of z-image, flux.2 klein 4b, flux.3 klein and krea 2 are whole language models qwen3 4b and qwen3-vl 4b , and the loaded one writes. nothing is downloaded and nothing leaves the console",
+          "it takes about half a minute",
+          "the text is a job in the queue: it waits while an image is made, and stop ends it",
+          "undo gives your prompt back. enhance once more writes another version of your prompt",
+          "words in quotation marks stay letter for letter, so a sign that says open keeps its sign. lora and lora:name stay as typed",
+          "the answer is in english, whatever language your prompt is in",
+          "z-image turbo, flux.2 klein 4b its text encoder: qwen3 4b; enhance: yes",
+          "flux.3 klein, krea 2 its text encoder: qwen3-vl 4b; enhance: yes",
+          "flux.2 klein 9b its text encoder: qwen3 8b; enhance: not yet: its file has an output head of its own",
+          "moss-image its text encoder: qwen3.5 9b; enhance: not yet: an output head and a tokenizer of its own",
+          "anima its text encoder: qwen3 0.6b base; enhance: no: a base model, which continues text and answers no chat",
+          "sdxl, sd 1.5 its text encoder: clip; enhance: no: not a language model",
+          "krea 2 turbo a prompt from enhance: 73 to 108 tokens in 24 to 38 s",
+          "z-image turbo a prompt from enhance: 87 to 104 tokens in 26 to 38 s",
+          "flux.2 klein 4b a prompt from enhance: 83 to 105 tokens in 25 to 39 s",
+          "flux.3 klein a prompt from enhance: 88 to 105 tokens in 26 to 36 s",
+          "the encoders write about 3 tokens a second. a long chat is slower, since the whole chat is computed again for each token: 0.9 tokens a second at 1000 tokens",
+          "images between text jobs were as before, and as much memory was free after an image with a text job before it as without one",
+          "a text encoder that is not quantized works too: comfy-org s qwen 3 4b.safetensors 8 gb took 60 s for a prompt",
+          "the tv says ready for prompts while a prompt is being written",
+          "a page that was open before the update should be loaded again",
+          "found while testing, and the same in 1.10.0: krea 2 with two loras of 0.7 gb together at 1024x1024 can fail with out of memory right after a start, although the hint says they fit. one lora runs. console.md has the runs"
+        ],
+        "digest": "98bd8ff319572b2a390747241a26e6c7f7f067406ea0a30decf6141bc9eb1a6d",
+        "eligible": true,
+        "fingerprint_version": 2,
+        "message_id": 197,
+        "notified": false
       }
     },
     "itsPLK/ps5-payload-manager": {
@@ -136,7 +169,8 @@
       "422599021",
       "461675214",
       "462442294",
-      "462580548"
+      "462580548",
+      "463161868"
     ],
     "EchoStretch/kstuff-lite": [
       "392541028",
