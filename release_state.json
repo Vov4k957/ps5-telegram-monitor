@@ -1,15 +1,15 @@
 {
   "commands_menu_configured": true,
   "commands_menu_scope_cleared": true,
-  "last_heartbeat": "2026-11-30T14:57:21.396453+00:00",
+  "last_heartbeat": "2026-11-30T15:01:15.299890+00:00",
   "last_run": {
     "checked_repositories": 9,
-    "completed_at": "2026-11-30T14:57:21.396453+00:00",
+    "completed_at": "2026-11-30T15:01:15.299890+00:00",
     "errors": [],
     "event": "workflow_dispatch",
     "notifications_sent": 0,
-    "run_id": "46444668480",
-    "started_at": "2026-11-30T14:57:16.454793+00:00",
+    "run_id": "46445368102",
+    "started_at": "2026-11-30T15:01:08.316769+00:00",
     "updates_processed": 0
   },
   "release_watch": {
@@ -134,18 +134,17 @@
         "notified": false
       },
       "463520035": {
-        "body": "",
-        "body_length": 0,
-        "bullets": [],
-        "digest": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "body": "features ux improvements payload api : other payloads can now check for and install their own updates, and start installed payloads, through a small http api api v1 instead of touching payload manager s files. updates come from the same catalog the payload was installed from. it can be turned off with the new payload api setting. see payload api.md payload api.md for details 170 new payload categories : added translations for the games , files saves and monitoring debugging categories used by the official repository how to update you do not need to manually download or replace your original pldmgr.elf file simply install the update directly within the payload manager app from the repository the updated version will automatically launch on every subsequent startup, regardless of whether you load the old or new .elf file initially",
+        "body_length": 840,
+        "bullets": [
+          "payload api : other payloads can now check for and install their own updates, and start installed payloads, through a small http api api v1 instead of touching payload manager s files. updates come from the same catalog the payload was installed from. it can be turned off with the new payload api setting. see payload api.md payload api.md for details 170",
+          "new payload categories : added translations for the games , files saves and monitoring debugging categories used by the official repository"
+        ],
+        "digest": "8a9cbe30e40725daffd2c3b54563abe8fbc0cfd0ad41b329d3103e32df7f650b",
         "eligible": true,
         "fingerprint_version": 2,
         "message_id": 198,
-        "notified": false,
-        "pending": {
-          "digest": "8a9cbe30e40725daffd2c3b54563abe8fbc0cfd0ad41b329d3103e32df7f650b",
-          "first_seen": 1796050639.9185324
-        }
+        "notified": true
       }
     }
   },
