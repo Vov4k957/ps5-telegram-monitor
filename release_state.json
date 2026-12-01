@@ -1,40 +1,19 @@
 {
   "commands_menu_configured": true,
   "commands_menu_scope_cleared": true,
-  "last_heartbeat": "2026-11-30T20:14:31.237414+00:00",
+  "last_heartbeat": "2026-12-01T15:17:24.201508+00:00",
   "last_run": {
     "checked_repositories": 9,
-    "completed_at": "2026-11-30T20:14:31.237414+00:00",
+    "completed_at": "2026-12-01T15:17:24.201508+00:00",
     "errors": [],
     "event": "workflow_dispatch",
     "notifications_sent": 0,
-    "run_id": "46503905413",
-    "started_at": "2026-11-30T20:14:27.153827+00:00",
+    "run_id": "46677237450",
+    "started_at": "2026-12-01T15:17:17.338915+00:00",
     "updates_processed": 0
   },
   "release_watch": {
     "Darkatek7/PS5SD": {
-      "462442294": {
-        "body": "ps5sd 1.9.0 keeps the models and loras on the ps5 s m.2 ssd or a usb drive, and moves them there with one button models and loras on another drive the console s own storage fills fast: the catalog alone is over 100 gb. the models and the loras can now live on the ps5 s extended storage the m.2 ssd, mnt ext0 or mnt ext1 or on a usb drive mnt usb0 to usb7 , exfat in settings, under storage , models and loras says where they are. each other drive has move models and loras here . it says how much moves, how much is free there and about how long it takes, and asks first the model is unloaded while they move, and the page shows the progress with cancel . each file is copied through the bundled ftpsrv and checked. only then does the title use the new folders and delete the old copies. the model then loads again a failure, a cancel or a close of the title while the files are copied leaves everything where it was. copies that are done stay on the drive, and the next move skips them downloads and uploads go to the drive the models are on, and free on ... in get more is that drive s room if the drive is gone when the title starts a usb drive unplugged , the model list is empty, downloads wait, and nothing is written to the empty mount point. plug it in and press refresh , or move to another drive: nothing is copied then, and the title uses that drive s folders during a move, switches, downloads, uploads and changes to models and loras are refused. a move does not start while an image job, a download, a switch or an upload runs the api has get post delete ps5sd v1 app storage move , and get ps5sd v1 app storage names the drives and where the models are; api.md has them measured on the console the title reads models from the m.2 as fast as from its own storage, about 1.7 gb s the test console s models and loras, 216 files and 152.7 gb, moved to the m.2 in about 12 minutes 150 to 300 mb s . the console s free space went from 20.3 gb to 203.7 gb. a move back to the console runs at about 85 mb s krea 2 turbo and a lora loaded from the m.2, and downloads, uploads and deletes went there. after a restart the title came up with the models on the m.2 a move to a usb drive has not been tested. a usb stick reads much slower than the m.2 about 90 mb s , so a large model takes longer to load from it going back to an older release an update to 1.9.0 keeps the models where they are, on the console. a release before 1.9.0 does not know storage.txt : if you go back to one after a move, its model list is empty. the files stay safe on the drive. install 1.9.0 again, or move them back to the console before you go back install update from the homebrew store, or unpack ppsa99576.zip into data homebrew and let shadowmountplus scan next roadmap.md",
-        "body_length": 2761,
-        "bullets": [
-          "in settings, under storage , models and loras says where they are. each other drive has move models and loras here . it says how much moves, how much is free there and about how long it takes, and asks first",
-          "the model is unloaded while they move, and the page shows the progress with cancel . each file is copied through the bundled ftpsrv and checked. only then does the title use the new folders and delete the old copies. the model then loads again",
-          "a failure, a cancel or a close of the title while the files are copied leaves everything where it was. copies that are done stay on the drive, and the next move skips them",
-          "downloads and uploads go to the drive the models are on, and free on ... in get more is that drive s room",
-          "if the drive is gone when the title starts a usb drive unplugged , the model list is empty, downloads wait, and nothing is written to the empty mount point. plug it in and press refresh , or move to another drive: nothing is copied then, and the title uses that drive s folders",
-          "during a move, switches, downloads, uploads and changes to models and loras are refused. a move does not start while an image job, a download, a switch or an upload runs",
-          "the title reads models from the m.2 as fast as from its own storage, about 1.7 gb s",
-          "the test console s models and loras, 216 files and 152.7 gb, moved to the m.2 in about 12 minutes 150 to 300 mb s . the console s free space went from 20.3 gb to 203.7 gb. a move back to the console runs at about 85 mb s",
-          "krea 2 turbo and a lora loaded from the m.2, and downloads, uploads and deletes went there. after a restart the title came up with the models on the m.2",
-          "a move to a usb drive has not been tested. a usb stick reads much slower than the m.2 about 90 mb s , so a large model takes longer to load from it"
-        ],
-        "digest": "67a882981c8fdd2163ae43cf7bdeba0c3d3bf0fac7380d679a7eeb397403c6a4",
-        "eligible": true,
-        "fingerprint_version": 2,
-        "message_id": 195,
-        "notified": false
-      },
       "462580548": {
         "body": "ps5sd 1.10.0 adds anima, an anime and illustration model, to the catalog issue 28 anima in the catalog anima circlestone labs and comfy org, 2 billion parameters draws anime and illustration, not photos. it reads danbooru tags, plain sentences and both mixed. get more has it three times anima turbo q8 0 featured : 10 steps at cfg 1. start with this one anima aesthetic q8 0 : tuned for a finished art style, at cfg 4.5 with a negative prompt, 30 steps anima base q8 0 : the model as it was trained, the one loras are made for. the same settings as aesthetic all three use qwen3 0.6b base as the text encoder and the qwen-image vae. each is 3.1 gb, of which they share 0.9 gb. the model s card names sizes from 512 512 to 1536 1536; 1024 1024, 832 1216 and 1536 1536 ran on the console. models.md has the prompt rules from the model s card the licence is circlestone labs non-commercial one: the model may not be sold or hosted for money. the pictures it makes are yours, also to sell anima models and loras are told by their tensors an anima file, and an anima lora, now has the family anima . before, ps5sd took both for wan the lora list shows which loras fit, and the civitai search starts at base model anima when anima is loaded make a preset on an anima diffusion model that came alone fills in the text encoder and the vae civitai search a model with versions for several base models a style for pony, sdxl and anima shows the version for the searched base model first. before, the card showed the newest version, whatever it was for after a reload on the civitai tab, the search uses the loaded model s base model. before, it searched with any while the field named the base model measured on the console turbo, 1024 1024 steps, cfg: 10, 1; time: 36 s turbo, 1536 1536 steps, cfg: 10, 1; time: 1 min 44 s aesthetic or base, 1024 1024 steps, cfg: 30, 4.5; time: 2 min 45 s base with a turbo lora, 1024 1024 steps, cfg: 10, 1; time: 40 s 6.3 gib or more of the 11.44 gib of memory stayed free after each run cache-mode spectrum halved the time of aesthetic 84 s , but the picture was softer, so the presets run without it install update from the homebrew store, or unpack ppsa99576.zip into data homebrew and let shadowmountplus scan next roadmap.md: a text model on the console, for an enhance button that writes a short prompt out issue 27 and for a description of a picture issue 14",
         "body_length": 2393,
