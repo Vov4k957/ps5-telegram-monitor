@@ -1,44 +1,19 @@
 {
   "commands_menu_configured": true,
   "commands_menu_scope_cleared": true,
-  "last_heartbeat": "2026-12-01T15:17:24.201508+00:00",
+  "last_heartbeat": "2026-12-01T18:49:20.394273+00:00",
   "last_run": {
     "checked_repositories": 9,
-    "completed_at": "2026-12-01T15:17:24.201508+00:00",
+    "completed_at": "2026-12-01T18:49:20.394273+00:00",
     "errors": [],
     "event": "workflow_dispatch",
     "notifications_sent": 0,
-    "run_id": "46677237450",
-    "started_at": "2026-12-01T15:17:17.338915+00:00",
+    "run_id": "46719153124",
+    "started_at": "2026-12-01T18:49:16.743919+00:00",
     "updates_processed": 0
   },
   "release_watch": {
     "Darkatek7/PS5SD": {
-      "462580548": {
-        "body": "ps5sd 1.10.0 adds anima, an anime and illustration model, to the catalog issue 28 anima in the catalog anima circlestone labs and comfy org, 2 billion parameters draws anime and illustration, not photos. it reads danbooru tags, plain sentences and both mixed. get more has it three times anima turbo q8 0 featured : 10 steps at cfg 1. start with this one anima aesthetic q8 0 : tuned for a finished art style, at cfg 4.5 with a negative prompt, 30 steps anima base q8 0 : the model as it was trained, the one loras are made for. the same settings as aesthetic all three use qwen3 0.6b base as the text encoder and the qwen-image vae. each is 3.1 gb, of which they share 0.9 gb. the model s card names sizes from 512 512 to 1536 1536; 1024 1024, 832 1216 and 1536 1536 ran on the console. models.md has the prompt rules from the model s card the licence is circlestone labs non-commercial one: the model may not be sold or hosted for money. the pictures it makes are yours, also to sell anima models and loras are told by their tensors an anima file, and an anima lora, now has the family anima . before, ps5sd took both for wan the lora list shows which loras fit, and the civitai search starts at base model anima when anima is loaded make a preset on an anima diffusion model that came alone fills in the text encoder and the vae civitai search a model with versions for several base models a style for pony, sdxl and anima shows the version for the searched base model first. before, the card showed the newest version, whatever it was for after a reload on the civitai tab, the search uses the loaded model s base model. before, it searched with any while the field named the base model measured on the console turbo, 1024 1024 steps, cfg: 10, 1; time: 36 s turbo, 1536 1536 steps, cfg: 10, 1; time: 1 min 44 s aesthetic or base, 1024 1024 steps, cfg: 30, 4.5; time: 2 min 45 s base with a turbo lora, 1024 1024 steps, cfg: 10, 1; time: 40 s 6.3 gib or more of the 11.44 gib of memory stayed free after each run cache-mode spectrum halved the time of aesthetic 84 s , but the picture was softer, so the presets run without it install update from the homebrew store, or unpack ppsa99576.zip into data homebrew and let shadowmountplus scan next roadmap.md: a text model on the console, for an enhance button that writes a short prompt out issue 27 and for a description of a picture issue 14",
-        "body_length": 2393,
-        "bullets": [
-          "anima turbo q8 0 featured : 10 steps at cfg 1. start with this one",
-          "anima aesthetic q8 0 : tuned for a finished art style, at cfg 4.5 with a negative prompt, 30 steps",
-          "anima base q8 0 : the model as it was trained, the one loras are made for. the same settings as aesthetic",
-          "an anima file, and an anima lora, now has the family anima . before, ps5sd took both for wan",
-          "the lora list shows which loras fit, and the civitai search starts at base model anima when anima is loaded",
-          "make a preset on an anima diffusion model that came alone fills in the text encoder and the vae",
-          "a model with versions for several base models a style for pony, sdxl and anima shows the version for the searched base model first. before, the card showed the newest version, whatever it was for",
-          "after a reload on the civitai tab, the search uses the loaded model s base model. before, it searched with any while the field named the base model",
-          "turbo, 1024 1024 steps, cfg: 10, 1; time: 36 s",
-          "turbo, 1536 1536 steps, cfg: 10, 1; time: 1 min 44 s",
-          "aesthetic or base, 1024 1024 steps, cfg: 30, 4.5; time: 2 min 45 s",
-          "base with a turbo lora, 1024 1024 steps, cfg: 10, 1; time: 40 s",
-          "6.3 gib or more of the 11.44 gib of memory stayed free after each run",
-          "cache-mode spectrum halved the time of aesthetic 84 s , but the picture was softer, so the presets run without it"
-        ],
-        "digest": "a02d5ba563f1854019dc319ac7637d987aa1a2840d0ffb9438e613cdd7cd8e26",
-        "eligible": true,
-        "fingerprint_version": 2,
-        "message_id": 196,
-        "notified": false
-      },
       "463161868": {
         "body": "ps5sd 1.11.0 adds enhance: the text encoder of the loaded model writes a full prompt from a few words issue 27 enhance enhance under the prompt turns a cat on a roof into a paragraph with the cat, the roof, the light, the colours and the composition. the text goes into the prompt box, where you can change it; no image starts by itself it needs no model of its own. the text encoders of z-image, flux.2 klein 4b, flux.3 klein and krea 2 are whole language models qwen3 4b and qwen3-vl 4b , and the loaded one writes. nothing is downloaded and nothing leaves the console it takes about half a minute the text is a job in the queue: it waits while an image is made, and stop ends it undo gives your prompt back. enhance once more writes another version of your prompt words in quotation marks stay letter for letter, so a sign that says open keeps its sign. lora and lora:name stay as typed the answer is in english, whatever language your prompt is in the button shows only while the loaded model can write z-image turbo, flux.2 klein 4b its text encoder: qwen3 4b; enhance: yes flux.3 klein, krea 2 its text encoder: qwen3-vl 4b; enhance: yes flux.2 klein 9b its text encoder: qwen3 8b; enhance: not yet: its file has an output head of its own moss-image its text encoder: qwen3.5 9b; enhance: not yet: an output head and a tokenizer of its own anima its text encoder: qwen3 0.6b base; enhance: no: a base model, which continues text and answers no chat sdxl, sd 1.5 its text encoder: clip; enhance: no: not a language model models.md has the details text through the api post sdcpp v1 txt gen gives the same engine to other programs: a chat messages , max tokens , temperature , top p and seed . the answer is a job of the kind txt gen in the queue of the images, and get sdcpp v1 capabilities says in text generation whether the loaded model can write. api.md has the request measured on the console krea 2 turbo a prompt from enhance: 73 to 108 tokens in 24 to 38 s z-image turbo a prompt from enhance: 87 to 104 tokens in 26 to 38 s flux.2 klein 4b a prompt from enhance: 83 to 105 tokens in 25 to 39 s flux.3 klein a prompt from enhance: 88 to 105 tokens in 26 to 36 s the encoders write about 3 tokens a second. a long chat is slower, since the whole chat is computed again for each token: 0.9 tokens a second at 1000 tokens images between text jobs were as before, and as much memory was free after an image with a text job before it as without one a text encoder that is not quantized works too: comfy-org s qwen 3 4b.safetensors 8 gb took 60 s for a prompt known limits the tv says ready for prompts while a prompt is being written a page that was open before the update should be loaded again found while testing, and the same in 1.10.0: krea 2 with two loras of 0.7 gb together at 1024x1024 can fail with out of memory right after a start, although the hint says they fit. one lora runs. console.md has the runs install update from the homebrew store, or unpack ppsa99576.zip into data homebrew and let shadowmountplus scan next roadmap.md: a description of a picture with the same engine issue 14 , and a text encoder on another machine issue 29",
         "body_length": 3158,
