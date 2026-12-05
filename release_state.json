@@ -1,18 +1,31 @@
 {
   "commands_menu_configured": true,
   "commands_menu_scope_cleared": true,
-  "last_heartbeat": "2026-12-02T14:55:29.633283+00:00",
+  "last_heartbeat": "2026-12-05T00:31:20.885946+00:00",
   "last_run": {
     "checked_repositories": 9,
-    "completed_at": "2026-12-02T14:55:29.633283+00:00",
+    "completed_at": "2026-12-05T00:31:20.885946+00:00",
     "errors": [],
     "event": "workflow_dispatch",
-    "notifications_sent": 0,
-    "run_id": "46908277262",
-    "started_at": "2026-12-02T14:55:25.523197+00:00",
+    "notifications_sent": 1,
+    "run_id": "47454948637",
+    "started_at": "2026-12-05T00:31:14.962164+00:00",
     "updates_processed": 0
   },
-  "release_watch": {},
+  "release_watch": {
+    "itsPLK/ps5-payload-manager": {
+      "469885057": {
+        "body": "",
+        "body_length": 0,
+        "bullets": [],
+        "digest": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "eligible": true,
+        "fingerprint_version": 2,
+        "message_id": 208,
+        "notified": false
+      }
+    }
+  },
   "repositories": {
     "Darkatek7/PS5SD": [
       "454428848",
@@ -155,7 +168,8 @@
       "316691806",
       "316164583",
       "461830936",
-      "463520035"
+      "463520035",
+      "469885057"
     ],
     "itsPLK/ps5-webkit-autoloader": [
       "454874663",
