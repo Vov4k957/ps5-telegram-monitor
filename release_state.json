@@ -1,32 +1,31 @@
 {
   "commands_menu_configured": true,
   "commands_menu_scope_cleared": true,
-  "last_heartbeat": "2026-12-05T00:32:25.379775+00:00",
+  "last_heartbeat": "2026-12-05T00:35:28.980243+00:00",
   "last_run": {
     "checked_repositories": 9,
-    "completed_at": "2026-12-05T00:32:25.379775+00:00",
+    "completed_at": "2026-12-05T00:35:28.980243+00:00",
     "errors": [],
     "event": "workflow_dispatch",
     "notifications_sent": 0,
-    "run_id": "47455072065",
-    "started_at": "2026-12-05T00:32:22.110908+00:00",
+    "run_id": "47455453476",
+    "started_at": "2026-12-05T00:35:22.397124+00:00",
     "updates_processed": 0
   },
   "release_watch": {
     "itsPLK/ps5-payload-manager": {
       "469885057": {
-        "body": "",
-        "body_length": 0,
-        "bullets": [],
-        "digest": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "body": "bug fixes service restored notifications : removed the web server health check added in v0.6.4. on some setups it kept restarting the server and showing service restored every few seconds 190 stuck could not resolve hostname : fixed dns lookups staying broken after one failure when the secondary dns is set to 127.0.0.2 common in nanodns setups 183, 186 how to update you do not need to manually download or replace your original pldmgr.elf file simply install the update directly within the payload manager app from the repository the updated version will automatically launch on every subsequent startup, regardless of whether you load the old or new .elf file initially",
+        "body_length": 673,
+        "bullets": [
+          "service restored notifications : removed the web server health check added in v0.6.4. on some setups it kept restarting the server and showing service restored every few seconds 190",
+          "stuck could not resolve hostname : fixed dns lookups staying broken after one failure when the secondary dns is set to 127.0.0.2 common in nanodns setups 183, 186"
+        ],
+        "digest": "a14b2eba1260cca1afc82f2553f98ed4d5e31f92c5ba6ce885cc34d54fbdf425",
         "eligible": true,
         "fingerprint_version": 2,
         "message_id": 208,
-        "notified": false,
-        "pending": {
-          "digest": "a14b2eba1260cca1afc82f2553f98ed4d5e31f92c5ba6ce885cc34d54fbdf425",
-          "first_seen": 1796430744.24627
-        }
+        "notified": true
       }
     }
   },
