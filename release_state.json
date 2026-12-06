@@ -1,15 +1,15 @@
 {
   "commands_menu_configured": true,
   "commands_menu_scope_cleared": true,
-  "last_heartbeat": "2026-12-05T15:24:27.042585+00:00",
+  "last_heartbeat": "2026-12-06T02:49:21.209632+00:00",
   "last_run": {
     "checked_repositories": 9,
-    "completed_at": "2026-12-05T15:24:27.042585+00:00",
+    "completed_at": "2026-12-06T02:49:21.209632+00:00",
     "errors": [],
     "event": "workflow_dispatch",
     "notifications_sent": 1,
-    "run_id": "47535995531",
-    "started_at": "2026-12-05T15:24:16.981441+00:00",
+    "run_id": "47600142266",
+    "started_at": "2026-12-06T02:49:13.521381+00:00",
     "updates_processed": 0
   },
   "release_watch": {
@@ -40,6 +40,22 @@
         "eligible": true,
         "fingerprint_version": 2,
         "message_id": 210,
+        "notified": false
+      },
+      "470847185": {
+        "body": "ps5sd 1.12.1 fixes a move that could lose a file. please update if you use move here fixed move here skipped a file of 16 mb or more when the drive had a file of the same name and size already, and then deleted the file on the old drive. when the two had other bytes, only the older file was left. this could happen after copy here : a lora replaced by a new version of the same size, then a move onto that copy. it was so since 1.9.0 a move now reads both files. with the same bytes it skips the file; with other bytes it copies the new one over the old one. only then is the file on the old drive deleted copy here keeps the size rule, since it deletes nothing. a large file that changed but kept its size is not copied again measured on the console on a usb drive the ps5 formatted as extended storage ext0 , with 177 lora files 17.8 gb and a copy of them there. a test lora on the m.2 had the same name and size as the one in the copy, and other bytes move of the loras onto that copy time: 244.5 s: 60 files were the same and skipped, the test lora was copied over the old one move of the loras back to the m.2 time: 238.7 s afterwards the drive held the new test lora the same sha-256 . a move onto a copy now takes about as long as a copy: 1.12.0 took 5.5 s, because it read nothing. console.md has the runs install update from the homebrew store, or unpack ppsa99576.zip into data homebrew and let shadowmountplus scan next roadmap.md: a description of a picture with the text engine issue 14 , and a text encoder on another machine issue 29",
+        "body_length": 1549,
+        "bullets": [
+          "move here skipped a file of 16 mb or more when the drive had a file of the same name and size already, and then deleted the file on the old drive. when the two had other bytes, only the older file was left. this could happen after copy here : a lora replaced by a new version of the same size, then a move onto that copy. it was so since 1.9.0",
+          "a move now reads both files. with the same bytes it skips the file; with other bytes it copies the new one over the old one. only then is the file on the old drive deleted",
+          "copy here keeps the size rule, since it deletes nothing. a large file that changed but kept its size is not copied again",
+          "move of the loras onto that copy time: 244.5 s: 60 files were the same and skipped, the test lora was copied over the old one",
+          "move of the loras back to the m.2 time: 238.7 s"
+        ],
+        "digest": "ddda7e0376617a35111bc0ad196704a1888d7b6e9f5fde69bb9e661b60c3a2b9",
+        "eligible": true,
+        "fingerprint_version": 2,
+        "message_id": 211,
         "notified": false
       }
     },
@@ -95,7 +111,8 @@
       "462442294",
       "462580548",
       "463161868",
-      "470426869"
+      "470426869",
+      "470847185"
     ],
     "EchoStretch/kstuff-lite": [
       "392541028",
