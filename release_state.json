@@ -1,15 +1,15 @@
 {
   "commands_menu_configured": true,
   "commands_menu_scope_cleared": true,
-  "last_heartbeat": "2026-12-07T15:24:22.622531+00:00",
+  "last_heartbeat": "2026-12-07T17:53:21.079360+00:00",
   "last_run": {
     "checked_repositories": 9,
-    "completed_at": "2026-12-07T15:24:22.622531+00:00",
+    "completed_at": "2026-12-07T17:53:21.079360+00:00",
     "errors": [],
     "event": "workflow_dispatch",
-    "notifications_sent": 0,
-    "run_id": "47853615489",
-    "started_at": "2026-12-07T15:24:18.299634+00:00",
+    "notifications_sent": 1,
+    "run_id": "47884086468",
+    "started_at": "2026-12-07T17:53:15.509720+00:00",
     "updates_processed": 0
   },
   "release_watch": {
@@ -28,6 +28,22 @@
         "eligible": true,
         "fingerprint_version": 2,
         "message_id": 211,
+        "notified": false
+      }
+    },
+    "itsPLK/ps5-webkit-autoloader": {
+      "472688763": {
+        "body": "downloads ps5 installer payload file: webkit-autoloader-installer v0.9.0.elf linux macos wsl installer-host file: webkit-autoloader-host v0.9.0.py windows installer-host file: webkit-autoloader-host v0.9.0.exe",
+        "body_length": 209,
+        "bullets": [
+          "ps5 installer payload file: webkit-autoloader-installer v0.9.0.elf",
+          "linux macos wsl installer-host file: webkit-autoloader-host v0.9.0.py",
+          "windows installer-host file: webkit-autoloader-host v0.9.0.exe"
+        ],
+        "digest": "df49d8c19f8b08cad7a565987559847380e53b1a583af0167edc886297847441",
+        "eligible": true,
+        "fingerprint_version": 2,
+        "message_id": 212,
         "notified": false
       }
     }
@@ -209,7 +225,8 @@
       "368588230",
       "368528977",
       "368280485",
-      "366798722"
+      "366798722",
+      "472688763"
     ],
     "owendswang/ps5-aria2": [
       "403774307",
