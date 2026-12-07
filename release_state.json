@@ -1,15 +1,15 @@
 {
   "commands_menu_configured": true,
   "commands_menu_scope_cleared": true,
-  "last_heartbeat": "2026-12-07T17:53:21.079360+00:00",
+  "last_heartbeat": "2026-12-07T17:54:25.878999+00:00",
   "last_run": {
     "checked_repositories": 9,
-    "completed_at": "2026-12-07T17:53:21.079360+00:00",
+    "completed_at": "2026-12-07T17:54:25.878999+00:00",
     "errors": [],
     "event": "workflow_dispatch",
-    "notifications_sent": 1,
-    "run_id": "47884086468",
-    "started_at": "2026-12-07T17:53:15.509720+00:00",
+    "notifications_sent": 0,
+    "run_id": "47884293562",
+    "started_at": "2026-12-07T17:54:19.497734+00:00",
     "updates_processed": 0
   },
   "release_watch": {
@@ -44,7 +44,11 @@
         "eligible": true,
         "fingerprint_version": 2,
         "message_id": 212,
-        "notified": false
+        "notified": false,
+        "pending": {
+          "digest": "60ea8c189f9c5948a15c133cea5090000a434df033a4a2039b1655cab052dd01",
+          "first_seen": 1796666064.854361
+        }
       }
     }
   },
