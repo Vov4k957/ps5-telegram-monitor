@@ -1,15 +1,15 @@
 {
   "commands_menu_configured": true,
   "commands_menu_scope_cleared": true,
-  "last_heartbeat": "2026-12-07T17:55:29.537978+00:00",
+  "last_heartbeat": "2026-12-07T17:59:00.723833+00:00",
   "last_run": {
     "checked_repositories": 9,
-    "completed_at": "2026-12-07T17:55:29.537978+00:00",
+    "completed_at": "2026-12-07T17:59:00.723833+00:00",
     "errors": [],
     "event": "workflow_dispatch",
     "notifications_sent": 0,
-    "run_id": "47884512032",
-    "started_at": "2026-12-07T17:55:25.458450+00:00",
+    "run_id": "47885061884",
+    "started_at": "2026-12-07T17:58:52.186619+00:00",
     "updates_processed": 0
   },
   "release_watch": {
@@ -33,22 +33,24 @@
     },
     "itsPLK/ps5-webkit-autoloader": {
       "472688763": {
-        "body": "downloads ps5 installer payload file: webkit-autoloader-installer v0.9.0.elf linux macos wsl installer-host file: webkit-autoloader-host v0.9.0.py windows installer-host file: webkit-autoloader-host v0.9.0.exe",
-        "body_length": 209,
+        "body": "dependencies updated ufm42 s wobkot to 728f988 relapse now works fully offline updated ps5-unified-autoloader to v0.1.8 includes bundled payload manager v0.6.6 updated ps5-elfldr to v0.28 changed dropped the poops payload; wobkot relapse is the only kernel exploit downloads ps5 installer payload file: webkit-autoloader-installer v0.9.0.elf linux macos wsl installer-host file: webkit-autoloader-host v0.9.0.py windows installer-host file: webkit-autoloader-host v0.9.0.exe",
+        "body_length": 474,
         "bullets": [
+          "updated ufm42 s wobkot to 728f988",
+          "relapse now works fully offline",
+          "updated ps5-unified-autoloader to v0.1.8",
+          "includes bundled payload manager v0.6.6",
+          "updated ps5-elfldr to v0.28",
+          "dropped the poops payload; wobkot relapse is the only kernel exploit",
           "ps5 installer payload file: webkit-autoloader-installer v0.9.0.elf",
           "linux macos wsl installer-host file: webkit-autoloader-host v0.9.0.py",
           "windows installer-host file: webkit-autoloader-host v0.9.0.exe"
         ],
-        "digest": "df49d8c19f8b08cad7a565987559847380e53b1a583af0167edc886297847441",
+        "digest": "cb461f6064bef00ee7150ef698afa3ce18777024b0d5ce1ea3cd6a0d16add1eb",
         "eligible": true,
         "fingerprint_version": 2,
         "message_id": 212,
-        "notified": false,
-        "pending": {
-          "digest": "cb461f6064bef00ee7150ef698afa3ce18777024b0d5ce1ea3cd6a0d16add1eb",
-          "first_seen": 1796666128.9380314
-        }
+        "notified": true
       }
     }
   },
