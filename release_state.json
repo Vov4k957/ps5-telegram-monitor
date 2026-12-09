@@ -1,41 +1,18 @@
 {
   "commands_menu_configured": true,
   "commands_menu_scope_cleared": true,
-  "last_heartbeat": "2026-12-08T02:49:20.385655+00:00",
+  "last_heartbeat": "2026-12-09T17:53:22.402620+00:00",
   "last_run": {
     "checked_repositories": 9,
-    "completed_at": "2026-12-08T02:49:20.385655+00:00",
+    "completed_at": "2026-12-09T17:53:22.402620+00:00",
     "errors": [],
     "event": "workflow_dispatch",
     "notifications_sent": 0,
-    "run_id": "47973877717",
-    "started_at": "2026-12-08T02:49:16.492679+00:00",
+    "run_id": "48367072886",
+    "started_at": "2026-12-09T17:53:17.902095+00:00",
     "updates_processed": 0
   },
-  "release_watch": {
-    "itsPLK/ps5-webkit-autoloader": {
-      "472688763": {
-        "body": "dependencies updated ufm42 s wobkot to 728f988 relapse now works fully offline updated ps5-unified-autoloader to v0.1.8 includes bundled payload manager v0.6.6 updated ps5-elfldr to v0.28 changed dropped the poops payload; wobkot relapse is the only kernel exploit setup instructions - see readme discussion thread for this release downloads ps5 installer payload file: webkit-autoloader-installer v0.9.0.elf linux macos wsl installer-host file: webkit-autoloader-host v0.9.0.py windows installer-host file: webkit-autoloader-host v0.9.0.exe",
-        "body_length": 541,
-        "bullets": [
-          "updated ufm42 s wobkot to 728f988",
-          "relapse now works fully offline",
-          "updated ps5-unified-autoloader to v0.1.8",
-          "includes bundled payload manager v0.6.6",
-          "updated ps5-elfldr to v0.28",
-          "dropped the poops payload; wobkot relapse is the only kernel exploit",
-          "ps5 installer payload file: webkit-autoloader-installer v0.9.0.elf",
-          "linux macos wsl installer-host file: webkit-autoloader-host v0.9.0.py",
-          "windows installer-host file: webkit-autoloader-host v0.9.0.exe"
-        ],
-        "digest": "e99200e0c790ff5e9013d7731655c5141482016955debec788626b777b3483cd",
-        "eligible": true,
-        "fingerprint_version": 2,
-        "message_id": 212,
-        "notified": true
-      }
-    }
-  },
+  "release_watch": {},
   "repositories": {
     "Darkatek7/PS5SD": [
       "454428848",
