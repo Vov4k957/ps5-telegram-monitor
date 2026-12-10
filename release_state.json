@@ -1,36 +1,32 @@
 {
   "commands_menu_configured": true,
   "commands_menu_scope_cleared": true,
-  "last_heartbeat": "2026-12-10T14:22:23.241949+00:00",
+  "last_heartbeat": "2026-12-10T14:25:34.311125+00:00",
   "last_run": {
     "checked_repositories": 9,
-    "completed_at": "2026-12-10T14:22:23.241949+00:00",
+    "completed_at": "2026-12-10T14:25:34.311125+00:00",
     "errors": [],
     "event": "workflow_dispatch",
     "notifications_sent": 0,
-    "run_id": "48566927217",
-    "started_at": "2026-12-10T14:22:19.567771+00:00",
+    "run_id": "48567556807",
+    "started_at": "2026-12-10T14:25:29.799745+00:00",
     "updates_processed": 0
   },
   "release_watch": {
     "itsPLK/ps5-webkit-autoloader": {
       "476783960": {
-        "body": "warning this is a pre-release test build from branch main . it is intended for early testing and may contain bugs, experimental features, or unfinished changes downloads ps5 installer payload file: webkit-autoloader-installer v0.9.1-pre-8736bec.elf linux macos wsl installer-host file: webkit-autoloader-host v0.9.1-pre-8736bec.py windows installer-host file: webkit-autoloader-host v0.9.1-pre-8736bec.exe",
-        "body_length": 405,
+        "body": "warning this is a pre-release test build from branch main . it is intended for early testing and may contain bugs, experimental features, or unfinished changes discussion topic for this release downloads ps5 installer payload file: webkit-autoloader-installer v0.9.1-pre-8736bec.elf linux macos wsl installer-host file: webkit-autoloader-host v0.9.1-pre-8736bec.py windows installer-host file: webkit-autoloader-host v0.9.1-pre-8736bec.exe",
+        "body_length": 439,
         "bullets": [
           "ps5 installer payload file: webkit-autoloader-installer v0.9.1-pre-8736bec.elf",
           "linux macos wsl installer-host file: webkit-autoloader-host v0.9.1-pre-8736bec.py",
           "windows installer-host file: webkit-autoloader-host v0.9.1-pre-8736bec.exe"
         ],
-        "digest": "c30afb9e15ef077bfbff1182a6a0fe2139ffbe9effea47f6ee6283002815bd43",
+        "digest": "dbe5cc5c1845eaedb045c13a5f875aee9568bff31471e6969c695f16bc79171e",
         "eligible": true,
         "fingerprint_version": 2,
         "message_id": 214,
-        "notified": false,
-        "pending": {
-          "digest": "dbe5cc5c1845eaedb045c13a5f875aee9568bff31471e6969c695f16bc79171e",
-          "first_seen": 1796912542.5182528
-        }
+        "notified": false
       }
     }
   },
