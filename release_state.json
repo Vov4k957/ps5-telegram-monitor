@@ -1,18 +1,35 @@
 {
   "commands_menu_configured": true,
   "commands_menu_scope_cleared": true,
-  "last_heartbeat": "2026-12-09T17:53:22.402620+00:00",
+  "last_heartbeat": "2026-12-10T14:20:42.722234+00:00",
   "last_run": {
     "checked_repositories": 9,
-    "completed_at": "2026-12-09T17:53:22.402620+00:00",
+    "completed_at": "2026-12-10T14:20:42.722234+00:00",
     "errors": [],
     "event": "workflow_dispatch",
-    "notifications_sent": 0,
-    "run_id": "48367072886",
-    "started_at": "2026-12-09T17:53:17.902095+00:00",
+    "notifications_sent": 1,
+    "run_id": "48566572816",
+    "started_at": "2026-12-10T14:20:34.393655+00:00",
     "updates_processed": 0
   },
-  "release_watch": {},
+  "release_watch": {
+    "itsPLK/ps5-webkit-autoloader": {
+      "476783960": {
+        "body": "warning this is a pre-release test build from branch main . it is intended for early testing and may contain bugs, experimental features, or unfinished changes downloads ps5 installer payload file: webkit-autoloader-installer v0.9.1-pre-8736bec.elf linux macos wsl installer-host file: webkit-autoloader-host v0.9.1-pre-8736bec.py windows installer-host file: webkit-autoloader-host v0.9.1-pre-8736bec.exe",
+        "body_length": 405,
+        "bullets": [
+          "ps5 installer payload file: webkit-autoloader-installer v0.9.1-pre-8736bec.elf",
+          "linux macos wsl installer-host file: webkit-autoloader-host v0.9.1-pre-8736bec.py",
+          "windows installer-host file: webkit-autoloader-host v0.9.1-pre-8736bec.exe"
+        ],
+        "digest": "c30afb9e15ef077bfbff1182a6a0fe2139ffbe9effea47f6ee6283002815bd43",
+        "eligible": true,
+        "fingerprint_version": 2,
+        "message_id": 214,
+        "notified": false
+      }
+    }
+  },
   "repositories": {
     "Darkatek7/PS5SD": [
       "454428848",
@@ -191,7 +208,8 @@
       "368528977",
       "368280485",
       "366798722",
-      "472688763"
+      "472688763",
+      "476783960"
     ],
     "owendswang/ps5-aria2": [
       "403774307",
