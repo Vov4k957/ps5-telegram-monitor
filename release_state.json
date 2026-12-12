@@ -1,32 +1,18 @@
 {
   "commands_menu_configured": true,
   "commands_menu_scope_cleared": true,
-  "last_heartbeat": "2026-12-12T07:15:35.287727+00:00",
+  "last_heartbeat": "2026-12-12T08:18:26.677580+00:00",
   "last_run": {
-    "checked_repositories": 11,
-    "completed_at": "2026-12-12T07:15:35.287727+00:00",
+    "checked_repositories": 9,
+    "completed_at": "2026-12-12T08:18:26.677580+00:00",
     "errors": [],
     "event": "workflow_dispatch",
     "notifications_sent": 0,
-    "run_id": "48945942794",
-    "started_at": "2026-12-12T07:15:30.472582+00:00",
+    "run_id": "48951490725",
+    "started_at": "2026-12-12T08:18:23.492746+00:00",
     "updates_processed": 0
   },
   "release_watch": {
-    "Acode-Foundation/Acode": {
-      "477796050": {
-        "body": "automated nightly pre-release compare changes fix fix android : deep-link errors 3200 e1e69ed by deadlyjack",
-        "body_length": 107,
-        "bullets": [
-          "fix android : deep-link errors 3200 e1e69ed by deadlyjack"
-        ],
-        "digest": "261520014e071b165de40985e5d54eee6ecaf479c201f3da856ff891daca25df",
-        "eligible": false,
-        "fingerprint_version": 2,
-        "message_id": null,
-        "notified": false
-      }
-    },
     "itsPLK/ps5-webkit-autoloader": {
       "476783960": {
         "body": "warning this is a pre-release test build from branch main . it is intended for early testing and may contain bugs, experimental features, or unfinished changes discussion topic for this release downloads ps5 installer payload file: webkit-autoloader-installer v0.9.1-pre-8736bec.elf linux macos wsl installer-host file: webkit-autoloader-host v0.9.1-pre-8736bec.py windows installer-host file: webkit-autoloader-host v0.9.1-pre-8736bec.exe",
@@ -45,46 +31,6 @@
     }
   },
   "repositories": {
-    "Acode-Foundation/Acode": [
-      "477796050",
-      "476295325",
-      "474806122",
-      "471930400",
-      "470978937",
-      "469491997",
-      "470108122",
-      "468806076",
-      "468271349",
-      "465943033",
-      "467380836",
-      "464407384",
-      "462167505",
-      "457766767",
-      "454270659",
-      "452378171",
-      "448276608",
-      "446718146",
-      "445102650",
-      "445877639",
-      "443925277",
-      "442603672",
-      "440048141",
-      "438831427",
-      "438092483",
-      "437407053",
-      "428744314",
-      "427560174",
-      "425140691",
-      "423962042"
-    ],
-    "Acode-Foundation/acode-ai-agent": [
-      "461004686",
-      "459060594",
-      "440654744",
-      "422846209",
-      "422779949",
-      "420561043"
-    ],
     "Darkatek7/PS5SD": [
       "454428848",
       "454374615",
