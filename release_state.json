@@ -1,18 +1,37 @@
 {
   "commands_menu_configured": true,
   "commands_menu_scope_cleared": true,
-  "last_heartbeat": "2026-12-12T14:20:33.804463+00:00",
+  "last_heartbeat": "2026-12-18T13:04:28.322885+00:00",
   "last_run": {
     "checked_repositories": 9,
-    "completed_at": "2026-12-12T14:20:33.804463+00:00",
+    "completed_at": "2026-12-18T13:04:28.322885+00:00",
     "errors": [],
     "event": "workflow_dispatch",
-    "notifications_sent": 0,
-    "run_id": "48984816485",
-    "started_at": "2026-12-12T14:20:29.126975+00:00",
+    "notifications_sent": 1,
+    "run_id": "50301064400",
+    "started_at": "2026-12-18T13:04:20.265329+00:00",
     "updates_processed": 0
   },
-  "release_watch": {},
+  "release_watch": {
+    "cobanov/PS5LM": {
+      "487867661": {
+        "body": "ps5lm 0.12.0 adds usb keyboard, mouse and hdmi-cec remote input on the console. it also expands fleet support, changes how the app budgets memory, and reuses matching system and tool prompts across conversations validation the release build passed cross-compilation, static package checks and build attestation verification. installation, upgrades and model inference on a physical ps5 have not been tested for this build. back up your settings before upgrading. the previous release remains available install or update download ps5lm-app-v0.12.0.zip and its .sha256 file. run sha256sum -c ps5lm-app-v0.12.0.zip.sha256 from the download folder. extract the zip and copy the ppsa99575 folder into data homebrew . to upgrade, replace the old application folder. keep your models, settings and downloads in data ps5lm some ftp clients reset permissions. if the app stops at launch, check that eboot.bin and sce module libc.prx inside the title folder both have mode 755. see the installation guide for console requirements and 169 for the field report the title id stays ppsa99575 . the console version is 01.012.000 . prosperostore tracks the app separately. check the version on its page before installing highlights use a usb keyboard or mouse, or a supported tv remote, on the dashboard. on ps5 pro the title requests a larger memory budget the model planner accounts for split files and model-specific memory, allows asymmetric q8 0 q4 0 kv cache types and recalculates market plans. see 163 the server can reuse matching system and tool prefixes after a restart. the bundled ftp server groups writes into 4 mib blocks. see 159 and 133 experimental fleet now supports more single-file models, manual splits and worker controls. fleet setup and limitations fixes address file tools startup, projector selection, download verification and qwen prompt reuse sha256 for the zip is c6e512fed9ae8a00dc89bef0e922d456f0f2b48a376720676890d155a12dd64b",
+        "body_length": 1943,
+        "bullets": [
+          "use a usb keyboard or mouse, or a supported tv remote, on the dashboard. on ps5 pro the title requests a larger memory budget",
+          "the model planner accounts for split files and model-specific memory, allows asymmetric q8 0 q4 0 kv cache types and recalculates market plans. see 163",
+          "the server can reuse matching system and tool prefixes after a restart. the bundled ftp server groups writes into 4 mib blocks. see 159 and 133",
+          "experimental fleet now supports more single-file models, manual splits and worker controls. fleet setup and limitations",
+          "fixes address file tools startup, projector selection, download verification and qwen prompt reuse"
+        ],
+        "digest": "4d372610e2512818a9a084e4be323cae50555b2211f08785dd25f6d958d04ccb",
+        "eligible": true,
+        "fingerprint_version": 2,
+        "message_id": 224,
+        "notified": false
+      }
+    }
+  },
   "repositories": {
     "Darkatek7/PS5SD": [
       "454428848",
@@ -76,7 +95,8 @@
       "418072999",
       "414901127",
       "401458914",
-      "401452979"
+      "401452979",
+      "487867661"
     ],
     "drakmor/ShadowMountPlus": [
       "425801278",
