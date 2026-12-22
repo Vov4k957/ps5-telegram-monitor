@@ -1,39 +1,32 @@
 {
   "commands_menu_configured": true,
   "commands_menu_scope_cleared": true,
-  "last_heartbeat": "2026-12-22T17:30:51.652918+00:00",
+  "last_heartbeat": "2026-12-22T17:34:25.429460+00:00",
   "last_run": {
     "checked_repositories": 9,
-    "completed_at": "2026-12-22T17:30:51.652918+00:00",
+    "completed_at": "2026-12-22T17:34:25.429460+00:00",
     "errors": [],
     "event": "workflow_dispatch",
     "notifications_sent": 0,
-    "run_id": "51123697922",
-    "started_at": "2026-12-22T17:30:48.426419+00:00",
+    "run_id": "51124483898",
+    "started_at": "2026-12-22T17:34:20.140465+00:00",
     "updates_processed": 0
   },
   "release_watch": {
     "drakmor/ShadowMountPlus": {
       "493196948": {
-        "body": "support fw 14.00-14.42 what s changed fix spanish traslation. by aia78 in fix brazilian portuguese translation by pristmc-code in fix pl pl translation by m-stefanski in new contributors aia78 made their first contribution in pristmc-code made their first contribution in m-stefanski made their first contribution in",
-        "body_length": 316,
+        "body": "what s changed support fw 14.00-14.42 fix spanish traslation. by aia78 in fix brazilian portuguese translation by pristmc-code in fix pl pl translation by m-stefanski in",
+        "body_length": 169,
         "bullets": [
           "fix spanish traslation. by aia78 in",
           "fix brazilian portuguese translation by pristmc-code in",
-          "fix pl pl translation by m-stefanski in",
-          "aia78 made their first contribution in",
-          "pristmc-code made their first contribution in",
-          "m-stefanski made their first contribution in"
+          "fix pl pl translation by m-stefanski in"
         ],
-        "digest": "97893be6980d51c1c221c16f8c3f36318fa4665c922bd3ebbe5ea91003c21119",
+        "digest": "60873d6e9c66b4ccf16206495d5c7cb9ce188ce35609efe0f40517d36ae46c9e",
         "eligible": true,
         "fingerprint_version": 2,
         "message_id": 225,
-        "notified": true,
-        "pending": {
-          "digest": "60873d6e9c66b4ccf16206495d5c7cb9ce188ce35609efe0f40517d36ae46c9e",
-          "first_seen": 1797960649.507414
-        }
+        "notified": true
       }
     }
   },
