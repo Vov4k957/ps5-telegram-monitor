@@ -1,18 +1,31 @@
 {
   "commands_menu_configured": true,
   "commands_menu_scope_cleared": true,
-  "last_heartbeat": "2026-12-20T13:04:24.405462+00:00",
+  "last_heartbeat": "2026-12-22T16:50:44.833619+00:00",
   "last_run": {
     "checked_repositories": 9,
-    "completed_at": "2026-12-20T13:04:24.405462+00:00",
+    "completed_at": "2026-12-22T16:50:44.833619+00:00",
     "errors": [],
     "event": "workflow_dispatch",
-    "notifications_sent": 0,
-    "run_id": "50628790749",
-    "started_at": "2026-12-20T13:04:21.682852+00:00",
+    "notifications_sent": 1,
+    "run_id": "51114707904",
+    "started_at": "2026-12-22T16:50:39.989383+00:00",
     "updates_processed": 0
   },
-  "release_watch": {},
+  "release_watch": {
+    "drakmor/ShadowMountPlus": {
+      "493196948": {
+        "body": "support fw 14.00-14.42",
+        "body_length": 22,
+        "bullets": [],
+        "digest": "c004da953bedd89f49844d8a21f427a59533d2d538e9703c4d54dc5b7988ac89",
+        "eligible": true,
+        "fingerprint_version": 2,
+        "message_id": 225,
+        "notified": false
+      }
+    }
+  },
   "repositories": {
     "Darkatek7/PS5SD": [
       "454428848",
@@ -112,7 +125,8 @@
       "332951681",
       "427230821",
       "428410044",
-      "438487450"
+      "438487450",
+      "493196948"
     ],
     "dviree/overdrivedebrid": [
       "437455487",
