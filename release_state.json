@@ -1,15 +1,15 @@
 {
   "commands_menu_configured": true,
   "commands_menu_scope_cleared": true,
-  "last_heartbeat": "2026-12-23T17:13:31.028203+00:00",
+  "last_heartbeat": "2026-12-23T17:29:29.905965+00:00",
   "last_run": {
     "checked_repositories": 9,
-    "completed_at": "2026-12-23T17:13:31.028203+00:00",
+    "completed_at": "2026-12-23T17:29:29.905965+00:00",
     "errors": [],
     "event": "workflow_dispatch",
-    "notifications_sent": 0,
-    "run_id": "51391375514",
-    "started_at": "2026-12-23T17:13:19.930128+00:00",
+    "notifications_sent": 1,
+    "run_id": "51394726968",
+    "started_at": "2026-12-23T17:29:18.133529+00:00",
     "updates_processed": 0
   },
   "release_watch": {
@@ -44,6 +44,16 @@
         "fingerprint_version": 2,
         "message_id": 227,
         "notified": true
+      },
+      "494964967": {
+        "body": "testkit devkit detection",
+        "body_length": 24,
+        "bullets": [],
+        "digest": "4d575b5cd7baca72c61988e71d2f7bfdffafd238e6a50a403b98b379e2224de5",
+        "eligible": true,
+        "fingerprint_version": 2,
+        "message_id": 229,
+        "notified": false
       }
     }
   },
@@ -148,7 +158,8 @@
       "428410044",
       "438487450",
       "493196948",
-      "494931681"
+      "494931681",
+      "494964967"
     ],
     "dviree/overdrivedebrid": [
       "437455487",
