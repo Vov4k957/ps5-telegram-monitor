@@ -1,15 +1,15 @@
 {
   "commands_menu_configured": true,
   "commands_menu_scope_cleared": true,
-  "last_heartbeat": "2026-12-23T19:44:25.526045+00:00",
+  "last_heartbeat": "2026-12-23T19:48:39.554258+00:00",
   "last_run": {
     "checked_repositories": 9,
-    "completed_at": "2026-12-23T19:44:25.526045+00:00",
+    "completed_at": "2026-12-23T19:48:39.554258+00:00",
     "errors": [],
     "event": "workflow_dispatch",
     "notifications_sent": 0,
-    "run_id": "51422196619",
-    "started_at": "2026-12-23T19:44:21.567014+00:00",
+    "run_id": "51422994414",
+    "started_at": "2026-12-23T19:48:32.947538+00:00",
     "updates_processed": 0
   },
   "release_watch": {
@@ -53,18 +53,24 @@
         "notified": false
       },
       "495130805": {
-        "body": "",
-        "body_length": 0,
-        "bullets": [],
-        "digest": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "body": "added alphabetical library sorting added install all pkgs for local, usb and smb folders with automatic installation order base update dlc added direct installation of local patches and dlc fixed background scanning conflicts with application launches and game switching fixed backport retries and fakelib merging improved game transfers with free space checks and automatic manual.lst updates reduced stack usage and improved stability with large libraries improved shellcore startup reliability and error diagnostics fixed filename case correction, configuration error notifications, calculate size persistence and ps5 controller navigation",
+        "body_length": 642,
+        "bullets": [
+          "added alphabetical library sorting",
+          "added install all pkgs for local, usb and smb folders with automatic installation order base update dlc",
+          "added direct installation of local patches and dlc",
+          "fixed background scanning conflicts with application launches and game switching",
+          "fixed backport retries and fakelib merging",
+          "improved game transfers with free space checks and automatic manual.lst updates",
+          "reduced stack usage and improved stability with large libraries",
+          "improved shellcore startup reliability and error diagnostics",
+          "fixed filename case correction, configuration error notifications, calculate size persistence and ps5 controller navigation"
+        ],
+        "digest": "470a9ee470ebe07e5aaf6ed05880ac8250d1701a941a83f01a17ac4ddf9f6cdb",
         "eligible": true,
         "fingerprint_version": 2,
         "message_id": 230,
-        "notified": false,
-        "pending": {
-          "digest": "470a9ee470ebe07e5aaf6ed05880ac8250d1701a941a83f01a17ac4ddf9f6cdb",
-          "first_seen": 1798055063.0177643
-        }
+        "notified": true
       }
     }
   },
