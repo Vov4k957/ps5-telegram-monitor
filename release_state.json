@@ -1,15 +1,15 @@
 {
   "commands_menu_configured": true,
   "commands_menu_scope_cleared": true,
-  "last_heartbeat": "2026-12-23T17:29:29.905965+00:00",
+  "last_heartbeat": "2026-12-23T19:38:27.607309+00:00",
   "last_run": {
     "checked_repositories": 9,
-    "completed_at": "2026-12-23T17:29:29.905965+00:00",
+    "completed_at": "2026-12-23T19:38:27.607309+00:00",
     "errors": [],
     "event": "workflow_dispatch",
-    "notifications_sent": 1,
-    "run_id": "51394726968",
-    "started_at": "2026-12-23T17:29:18.133529+00:00",
+    "notifications_sent": 0,
+    "run_id": "51420992710",
+    "started_at": "2026-12-23T19:38:22.834330+00:00",
     "updates_processed": 0
   },
   "release_watch": {
@@ -43,7 +43,11 @@
         "eligible": true,
         "fingerprint_version": 2,
         "message_id": 227,
-        "notified": true
+        "notified": true,
+        "pending": {
+          "digest": "cac51bc52bbdbb042369d11827f0185aa16c814f67ad5d49607d75c66de31a64",
+          "first_seen": 1798054704.299179
+        }
       },
       "494964967": {
         "body": "testkit devkit detection",
