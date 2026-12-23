@@ -1,15 +1,15 @@
 {
   "commands_menu_configured": true,
   "commands_menu_scope_cleared": true,
-  "last_heartbeat": "2026-12-23T17:09:22.352021+00:00",
+  "last_heartbeat": "2026-12-23T17:13:31.028203+00:00",
   "last_run": {
     "checked_repositories": 9,
-    "completed_at": "2026-12-23T17:09:22.352021+00:00",
+    "completed_at": "2026-12-23T17:13:31.028203+00:00",
     "errors": [],
     "event": "workflow_dispatch",
     "notifications_sent": 0,
-    "run_id": "51390525871",
-    "started_at": "2026-12-23T17:09:19.602723+00:00",
+    "run_id": "51391375514",
+    "started_at": "2026-12-23T17:13:19.930128+00:00",
     "updates_processed": 0
   },
   "release_watch": {
@@ -29,18 +29,21 @@
         "notified": true
       },
       "494931681": {
-        "body": "support up to fw 14.42",
-        "body_length": 22,
-        "bullets": [],
-        "digest": "17497fb2977ff90b15cd6007ece10e7b3567cc1939b0f8f523d7f85907264057",
+        "body": "support up to fw 14.42 what s changed add 14.10 testkit shellcore offsets by ng643 in add 14.00 testkit shellcore offsets by bb91z in add missing execute bits to folder-game executables during scan by phialsbasement in new contributors ng643 made their first contribution in bb91z made their first contribution in phialsbasement made their first contribution in",
+        "body_length": 361,
+        "bullets": [
+          "add 14.10 testkit shellcore offsets by ng643 in",
+          "add 14.00 testkit shellcore offsets by bb91z in",
+          "add missing execute bits to folder-game executables during scan by phialsbasement in",
+          "ng643 made their first contribution in",
+          "bb91z made their first contribution in",
+          "phialsbasement made their first contribution in"
+        ],
+        "digest": "299c3885461cd483bd348f78ccc90bf672c552dc382f439a00f506df53857ca4",
         "eligible": true,
         "fingerprint_version": 2,
         "message_id": 227,
-        "notified": false,
-        "pending": {
-          "digest": "299c3885461cd483bd348f78ccc90bf672c552dc382f439a00f506df53857ca4",
-          "first_seen": 1798045760.5009406
-        }
+        "notified": true
       }
     }
   },
