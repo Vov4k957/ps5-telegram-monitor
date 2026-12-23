@@ -1,15 +1,15 @@
 {
   "commands_menu_configured": true,
   "commands_menu_scope_cleared": true,
-  "last_heartbeat": "2026-12-23T19:39:22.740787+00:00",
+  "last_heartbeat": "2026-12-23T19:42:25.727410+00:00",
   "last_run": {
     "checked_repositories": 9,
-    "completed_at": "2026-12-23T19:39:22.740787+00:00",
+    "completed_at": "2026-12-23T19:42:25.727410+00:00",
     "errors": [],
     "event": "workflow_dispatch",
-    "notifications_sent": 1,
-    "run_id": "51421186883",
-    "started_at": "2026-12-23T19:39:18.925801+00:00",
+    "notifications_sent": 0,
+    "run_id": "51421800973",
+    "started_at": "2026-12-23T19:42:20.504698+00:00",
     "updates_processed": 0
   },
   "release_watch": {
@@ -29,25 +29,18 @@
         "notified": true
       },
       "494931681": {
-        "body": "support up to fw 14.42 what s changed add 14.10 testkit shellcore offsets by ng643 in add 14.00 testkit shellcore offsets by bb91z in add missing execute bits to folder-game executables during scan by phialsbasement in new contributors ng643 made their first contribution in bb91z made their first contribution in phialsbasement made their first contribution in",
-        "body_length": 361,
+        "body": "what s changed support up to fw 14.42 add 14.10 testkit shellcore offsets by ng643 in add 14.00 testkit shellcore offsets by bb91z in add missing execute bits to folder-game executables during scan by phialsbasement in",
+        "body_length": 218,
         "bullets": [
           "add 14.10 testkit shellcore offsets by ng643 in",
           "add 14.00 testkit shellcore offsets by bb91z in",
-          "add missing execute bits to folder-game executables during scan by phialsbasement in",
-          "ng643 made their first contribution in",
-          "bb91z made their first contribution in",
-          "phialsbasement made their first contribution in"
+          "add missing execute bits to folder-game executables during scan by phialsbasement in"
         ],
-        "digest": "299c3885461cd483bd348f78ccc90bf672c552dc382f439a00f506df53857ca4",
+        "digest": "cac51bc52bbdbb042369d11827f0185aa16c814f67ad5d49607d75c66de31a64",
         "eligible": true,
         "fingerprint_version": 2,
         "message_id": 227,
-        "notified": true,
-        "pending": {
-          "digest": "cac51bc52bbdbb042369d11827f0185aa16c814f67ad5d49607d75c66de31a64",
-          "first_seen": 1798054704.299179
-        }
+        "notified": true
       },
       "494964967": {
         "body": "testkit devkit detection",
