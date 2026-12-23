@@ -1,79 +1,18 @@
 {
   "commands_menu_configured": true,
   "commands_menu_scope_cleared": true,
-  "last_heartbeat": "2026-12-23T19:48:39.554258+00:00",
+  "last_heartbeat": "2026-12-23T20:23:24.397901+00:00",
   "last_run": {
-    "checked_repositories": 9,
-    "completed_at": "2026-12-23T19:48:39.554258+00:00",
+    "checked_repositories": 8,
+    "completed_at": "2026-12-23T20:23:24.397901+00:00",
     "errors": [],
     "event": "workflow_dispatch",
     "notifications_sent": 0,
-    "run_id": "51422994414",
-    "started_at": "2026-12-23T19:48:32.947538+00:00",
+    "run_id": "51429874539",
+    "started_at": "2026-12-23T20:23:21.146319+00:00",
     "updates_processed": 0
   },
-  "release_watch": {
-    "drakmor/ShadowMountPlus": {
-      "493196948": {
-        "body": "what s changed support fw 14.00-14.23 fix spanish traslation. by aia78 in fix brazilian portuguese translation by pristmc-code in fix pl pl translation by m-stefanski in",
-        "body_length": 169,
-        "bullets": [
-          "fix spanish traslation. by aia78 in",
-          "fix brazilian portuguese translation by pristmc-code in",
-          "fix pl pl translation by m-stefanski in"
-        ],
-        "digest": "d233abd018ceebe2581881719ea2fe6808e7f7c9eca2ce26f511187985088cfe",
-        "eligible": true,
-        "fingerprint_version": 2,
-        "message_id": 225,
-        "notified": true
-      },
-      "494931681": {
-        "body": "what s changed support up to fw 14.42 add 14.10 testkit shellcore offsets by ng643 in add 14.00 testkit shellcore offsets by bb91z in add missing execute bits to folder-game executables during scan by phialsbasement in",
-        "body_length": 218,
-        "bullets": [
-          "add 14.10 testkit shellcore offsets by ng643 in",
-          "add 14.00 testkit shellcore offsets by bb91z in",
-          "add missing execute bits to folder-game executables during scan by phialsbasement in"
-        ],
-        "digest": "cac51bc52bbdbb042369d11827f0185aa16c814f67ad5d49607d75c66de31a64",
-        "eligible": true,
-        "fingerprint_version": 2,
-        "message_id": 227,
-        "notified": true
-      },
-      "494964967": {
-        "body": "testkit devkit detection",
-        "body_length": 24,
-        "bullets": [],
-        "digest": "4d575b5cd7baca72c61988e71d2f7bfdffafd238e6a50a403b98b379e2224de5",
-        "eligible": true,
-        "fingerprint_version": 2,
-        "message_id": 229,
-        "notified": false
-      },
-      "495130805": {
-        "body": "added alphabetical library sorting added install all pkgs for local, usb and smb folders with automatic installation order base update dlc added direct installation of local patches and dlc fixed background scanning conflicts with application launches and game switching fixed backport retries and fakelib merging improved game transfers with free space checks and automatic manual.lst updates reduced stack usage and improved stability with large libraries improved shellcore startup reliability and error diagnostics fixed filename case correction, configuration error notifications, calculate size persistence and ps5 controller navigation",
-        "body_length": 642,
-        "bullets": [
-          "added alphabetical library sorting",
-          "added install all pkgs for local, usb and smb folders with automatic installation order base update dlc",
-          "added direct installation of local patches and dlc",
-          "fixed background scanning conflicts with application launches and game switching",
-          "fixed backport retries and fakelib merging",
-          "improved game transfers with free space checks and automatic manual.lst updates",
-          "reduced stack usage and improved stability with large libraries",
-          "improved shellcore startup reliability and error diagnostics",
-          "fixed filename case correction, configuration error notifications, calculate size persistence and ps5 controller navigation"
-        ],
-        "digest": "470a9ee470ebe07e5aaf6ed05880ac8250d1701a941a83f01a17ac4ddf9f6cdb",
-        "eligible": true,
-        "fingerprint_version": 2,
-        "message_id": 230,
-        "notified": true
-      }
-    }
-  },
+  "release_watch": {},
   "repositories": {
     "Darkatek7/PS5SD": [
       "454428848",
@@ -139,45 +78,6 @@
       "401458914",
       "401452979",
       "487867661"
-    ],
-    "drakmor/ShadowMountPlus": [
-      "425801278",
-      "423755814",
-      "419501255",
-      "419043877",
-      "419021810",
-      "418964633",
-      "409055830",
-      "409132053",
-      "402486811",
-      "400997880",
-      "393304103",
-      "392567661",
-      "382457527",
-      "381651160",
-      "378697042",
-      "376713021",
-      "375895145",
-      "375928601",
-      "373046304",
-      "372743906",
-      "367629578",
-      "367170409",
-      "355358065",
-      "354783675",
-      "354060561",
-      "352870571",
-      "345919046",
-      "333920145",
-      "335594088",
-      "332951681",
-      "427230821",
-      "428410044",
-      "438487450",
-      "493196948",
-      "494931681",
-      "494964967",
-      "495130805"
     ],
     "dviree/overdrivedebrid": [
       "437455487",
