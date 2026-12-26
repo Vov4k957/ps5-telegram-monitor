@@ -1,42 +1,18 @@
 {
   "commands_menu_configured": true,
   "commands_menu_scope_cleared": true,
-  "last_heartbeat": "2026-12-24T11:03:23.690324+00:00",
+  "last_heartbeat": "2026-12-26T11:03:30.815485+00:00",
   "last_run": {
     "checked_repositories": 8,
-    "completed_at": "2026-12-24T11:03:23.690324+00:00",
+    "completed_at": "2026-12-26T11:03:30.815485+00:00",
     "errors": [],
     "event": "workflow_dispatch",
-    "notifications_sent": 1,
-    "run_id": "51571334475",
-    "started_at": "2026-12-24T11:03:18.174171+00:00",
+    "notifications_sent": 0,
+    "run_id": "51938443225",
+    "started_at": "2026-12-26T11:03:28.027223+00:00",
     "updates_processed": 0
   },
-  "release_watch": {
-    "cobanov/PS5LM": {
-      "495993407": {
-        "body": "ps5lm 0.13.0 is a safety and repair release. gemma 4 loads again, saved prompts survive a restart, settings and downloads survive a crash, and other websites can no longer use the console from your browser if you run v0.12.0, update. by its code, v0.12.0 ends while it loads gemma 4, and with the file tools off any web page open on your network can send chats to the console and read the answers validation. the release build passed cross-compilation, static package checks and build attestation. this zip was then installed on a ps5 slim software 13.60 over an older version: it starts, serves the chat page, answers with qwen3.5 0.8b and 9b, and gemma 4 e4b loads and reads an image. the settings, download queue, file tools, api key and disk cache tests ran on earlier builds of the same code. ps5 pro and usb input were not tested install or update download ps5lm-app-v0.13.0.zip and its .sha256 file. run sha256sum -c ps5lm-app-v0.13.0.zip.sha256 from the download folder. extract the zip and copy the ppsa99575 folder into data homebrew . to upgrade, replace the old application folder. keep your models, settings and downloads in data ps5lm some ftp clients reset permissions. if the app stops at launch, check that eboot.bin and sce module libc.prx inside the title folder both have mode 755. see the installation guide for console requirements the title id stays ppsa99575 . the console version is 01.013.000 . the previous release remains available what may work differently a web client hosted on another address is refused until you put its address in llama arg cors origins . programs that call the api are not affected the console answers only to its ip address or a local name ps5 , ps5.local , .lan , .ts.net and similar . a public domain name needs an api key or an entry in llama arg cors origins chat models pick tokens on the gpu by default 150 , and models with a built-in draft use it when it fits 152 highlights gemma 4 loads again the disk prompt cache survives a restart. before, every start removed it. on a ps5 a 2,847 token chat comes back in 32 ms, not 710 ms qwen3.5 0.8b . prompts saved by an older version are not kept settings and the download queue survive a crash or a power loss , and a damaged queue no longer crashes the app at every start an optional api key : settings chat api key. it is off by default file tools stay in their folder , and api keys no longer appear in the log or in debug reports large mixture of experts models and models split into several files are planned by themselves 151 known limits gemma 4 e4b uses about 0.7 gib more memory than the app plans for one failed read of an expert, with a model streamed from the drive, still ends the app the review behind this release, with the console test results, is in docs audit.md sha256 for the zip is 5006b7185124a267aa961a2dcb8547595d6235401669687a6be29699394f3760",
-        "body_length": 2873,
-        "bullets": [
-          "a web client hosted on another address is refused until you put its address in llama arg cors origins . programs that call the api are not affected",
-          "the console answers only to its ip address or a local name ps5 , ps5.local , .lan , .ts.net and similar . a public domain name needs an api key or an entry in llama arg cors origins",
-          "chat models pick tokens on the gpu by default 150 , and models with a built-in draft use it when it fits 152",
-          "the disk prompt cache survives a restart. before, every start removed it. on a ps5 a 2,847 token chat comes back in 32 ms, not 710 ms qwen3.5 0.8b . prompts saved by an older version are not kept",
-          "settings and the download queue survive a crash or a power loss , and a damaged queue no longer crashes the app at every start",
-          "an optional api key : settings chat api key. it is off by default",
-          "file tools stay in their folder , and api keys no longer appear in the log or in debug reports",
-          "large mixture of experts models and models split into several files are planned by themselves 151",
-          "gemma 4 e4b uses about 0.7 gib more memory than the app plans for",
-          "one failed read of an expert, with a model streamed from the drive, still ends the app"
-        ],
-        "digest": "6a8c73e930150ef865e2a211d7fcfdd446bc668b849800146fc8402284df93cb",
-        "eligible": true,
-        "fingerprint_version": 2,
-        "message_id": 236,
-        "notified": false
-      }
-    }
-  },
+  "release_watch": {},
   "repositories": {
     "Darkatek7/PS5SD": [
       "454428848",
