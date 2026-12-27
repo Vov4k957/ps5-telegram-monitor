@@ -1,15 +1,15 @@
 {
   "commands_menu_configured": true,
   "commands_menu_scope_cleared": true,
-  "last_heartbeat": "2026-12-27T20:25:36.451866+00:00",
+  "last_heartbeat": "2026-12-27T23:13:24.618860+00:00",
   "last_run": {
     "checked_repositories": 9,
-    "completed_at": "2026-12-27T20:25:36.451866+00:00",
+    "completed_at": "2026-12-27T23:13:24.618860+00:00",
     "errors": [],
     "event": "workflow_dispatch",
     "notifications_sent": 1,
-    "run_id": "52166602399",
-    "started_at": "2026-12-27T20:25:29.658408+00:00",
+    "run_id": "52186444722",
+    "started_at": "2026-12-27T23:13:19.538560+00:00",
     "updates_processed": 0
   },
   "release_watch": {
@@ -59,6 +59,18 @@
         "eligible": true,
         "fingerprint_version": 2,
         "message_id": 239,
+        "notified": false
+      },
+      "500109770": {
+        "body": "features add smb mount support to dump directly to smb shares",
+        "body_length": 61,
+        "bullets": [
+          "add smb mount support to dump directly to smb shares"
+        ],
+        "digest": "1dd656146c3214d3a822780ee60fc5519c11c0bbee76599c5ec2f3fc3ed41af4",
+        "eligible": true,
+        "fingerprint_version": 2,
+        "message_id": 240,
         "notified": false
       }
     }
@@ -220,7 +232,8 @@
     "zefie/ps5-app-dumper": [
       "499511162",
       "499019369",
-      "499971195"
+      "499971195",
+      "500109770"
     ]
   },
   "ru_translation_enabled_notice": true,
