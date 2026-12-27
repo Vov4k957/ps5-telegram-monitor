@@ -1,15 +1,15 @@
 {
   "commands_menu_configured": true,
   "commands_menu_scope_cleared": true,
-  "last_heartbeat": "2026-12-27T12:47:21.646582+00:00",
+  "last_heartbeat": "2026-12-27T12:50:37.386142+00:00",
   "last_run": {
     "checked_repositories": 9,
-    "completed_at": "2026-12-27T12:47:21.646582+00:00",
+    "completed_at": "2026-12-27T12:50:37.386142+00:00",
     "errors": [],
     "event": "workflow_dispatch",
     "notifications_sent": 0,
-    "run_id": "52110742179",
-    "started_at": "2026-12-27T12:47:19.059856+00:00",
+    "run_id": "52111116309",
+    "started_at": "2026-12-27T12:50:34.658968+00:00",
     "updates_processed": 0
   },
   "release_watch": {
@@ -33,22 +33,19 @@
         "notified": false
       },
       "499511162": {
-        "body": "fixes for dumping ps4 games with settings i didn t test added 14.40 thanks to nick-cfw more testing to be done for 14.00, thanks for all the help so far conzzah 1",
-        "body_length": 162,
+        "body": "fixes for dumping ps4 games with settings i didn t test added 14.40 thanks to nick-cfw more testing to be done for 14.00, thanks for all the help so far conzzah 1 unfortunately this method is reported to crash on 14.42 during decryption, so it was likely fixed. no support for 14.42",
+        "body_length": 282,
         "bullets": [
           "fixes for dumping ps4 games with settings i didn t test",
           "added 14.40 thanks to nick-cfw",
-          "more testing to be done for 14.00, thanks for all the help so far conzzah 1"
+          "more testing to be done for 14.00, thanks for all the help so far conzzah 1",
+          "unfortunately this method is reported to crash on 14.42 during decryption, so it was likely fixed. no support for 14.42"
         ],
-        "digest": "2d1ba7ef39e25196b5daf93a9811474c2e6523bcba399bc4f9fc9a1cba2a2068",
+        "digest": "e81482e7a2477ada5e506cdc4a901df24a204ee46645d9520aef2fbefe3b8008",
         "eligible": false,
         "fingerprint_version": 2,
         "message_id": null,
-        "notified": false,
-        "pending": {
-          "digest": "e81482e7a2477ada5e506cdc4a901df24a204ee46645d9520aef2fbefe3b8008",
-          "first_seen": 1798375641.644371
-        }
+        "notified": false
       }
     }
   },
