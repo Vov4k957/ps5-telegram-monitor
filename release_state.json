@@ -1,18 +1,53 @@
 {
   "commands_menu_configured": true,
   "commands_menu_scope_cleared": true,
-  "last_heartbeat": "2026-12-26T11:03:30.815485+00:00",
+  "last_heartbeat": "2026-12-27T12:27:22.221618+00:00",
   "last_run": {
-    "checked_repositories": 8,
-    "completed_at": "2026-12-26T11:03:30.815485+00:00",
+    "checked_repositories": 9,
+    "completed_at": "2026-12-27T12:27:22.221618+00:00",
     "errors": [],
     "event": "workflow_dispatch",
     "notifications_sent": 0,
-    "run_id": "51938443225",
-    "started_at": "2026-12-26T11:03:28.027223+00:00",
+    "run_id": "52108392939",
+    "started_at": "2026-12-27T12:27:18.738070+00:00",
     "updates_processed": 0
   },
-  "release_watch": {},
+  "release_watch": {
+    "zefie/ps5-app-dumper": {
+      "499019369": {
+        "body": "initial release 14.00-14.23 patch decryption uses gpu method described here only tested on v14.10, with 30 ps5 games and 36 ps4 games workarounds for some buggy dumps, such as resuming don t need to full redump if some decryption fails only ffx remaster failed with 1434 files needing decryption, and 2-5 failing edge of memory , but resuming finished the remaining files and testing in shadps4 worked zefie purple theme binary will try the method on v14.00-v14.23, but again, only tested on v14.10 report from v14.00 that it works, but crashes if you try to stop a dump mid-way. v14.10 didn t do that how to use same way you do the original",
+        "body_length": 641,
+        "bullets": [
+          "initial release 14.00-14.23 patch",
+          "decryption uses gpu method described here",
+          "only tested on v14.10, with 30 ps5 games and 36 ps4 games",
+          "workarounds for some buggy dumps, such as resuming don t need to full redump if some decryption fails",
+          "only ffx remaster failed with 1434 files needing decryption, and 2-5 failing edge of memory , but resuming finished the remaining files and testing in shadps4 worked",
+          "binary will try the method on v14.00-v14.23, but again, only tested on v14.10",
+          "report from v14.00 that it works, but crashes if you try to stop a dump mid-way. v14.10 didn t do that"
+        ],
+        "digest": "5e0e56b17a602cd2d269a20777bd62b26799763e0535e6cc28d9cebb9108c2d0",
+        "eligible": false,
+        "fingerprint_version": 2,
+        "message_id": null,
+        "notified": false
+      },
+      "499511162": {
+        "body": "fixes for dumping ps4 games with settings i didn t test added 14.40 thanks to nick-cfw more testing to be done for 14.00, thanks for all the help so far conzzah 1",
+        "body_length": 162,
+        "bullets": [
+          "fixes for dumping ps4 games with settings i didn t test",
+          "added 14.40 thanks to nick-cfw",
+          "more testing to be done for 14.00, thanks for all the help so far conzzah 1"
+        ],
+        "digest": "2d1ba7ef39e25196b5daf93a9811474c2e6523bcba399bc4f9fc9a1cba2a2068",
+        "eligible": false,
+        "fingerprint_version": 2,
+        "message_id": null,
+        "notified": false
+      }
+    }
+  },
   "repositories": {
     "Darkatek7/PS5SD": [
       "454428848",
@@ -166,6 +201,10 @@
       "402632325",
       "402015363",
       "395974568"
+    ],
+    "zefie/ps5-app-dumper": [
+      "499511162",
+      "499019369"
     ]
   },
   "ru_translation_enabled_notice": true,
