@@ -1,18 +1,30 @@
 {
   "commands_menu_configured": true,
   "commands_menu_scope_cleared": true,
-  "last_heartbeat": "2026-12-28T21:02:30.862051+00:00",
+  "last_heartbeat": "2026-12-28T23:29:25.879675+00:00",
   "last_run": {
     "checked_repositories": 9,
-    "completed_at": "2026-12-28T21:02:30.862051+00:00",
+    "completed_at": "2026-12-28T23:29:25.879675+00:00",
     "errors": [],
     "event": "workflow_dispatch",
-    "notifications_sent": 0,
-    "run_id": "52384870873",
-    "started_at": "2026-12-28T21:02:23.907852+00:00",
+    "notifications_sent": 1,
+    "run_id": "52408605878",
+    "started_at": "2026-12-28T23:29:19.451893+00:00",
     "updates_processed": 0
   },
   "release_watch": {
+    "itsPLK/ps5-payload-manager": {
+      "501613630": {
+        "body": "",
+        "body_length": 0,
+        "bullets": [],
+        "digest": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "eligible": true,
+        "fingerprint_version": 2,
+        "message_id": 242,
+        "notified": false
+      }
+    },
     "zefie/ps5-app-dumper": {
       "499019369": {
         "body": "initial release 14.00-14.23 patch decryption uses gpu method described here only tested on v14.10, with 30 ps5 games and 36 ps4 games workarounds for some buggy dumps, such as resuming don t need to full redump if some decryption fails only ffx remaster failed with 1434 files needing decryption, and 2-5 failing edge of memory , but resuming finished the remaining files and testing in shadps4 worked zefie purple theme binary will try the method on v14.00-v14.23, but again, only tested on v14.10 report from v14.00 that it works, but crashes if you try to stop a dump mid-way. v14.10 didn t do that how to use same way you do the original",
@@ -205,7 +217,8 @@
       "316164583",
       "461830936",
       "463520035",
-      "469885057"
+      "469885057",
+      "501613630"
     ],
     "itsPLK/ps5-webkit-autoloader": [
       "454874663",
