@@ -1,32 +1,30 @@
 {
   "commands_menu_configured": true,
   "commands_menu_scope_cleared": true,
-  "last_heartbeat": "2026-12-28T23:31:22.246456+00:00",
+  "last_heartbeat": "2026-12-28T23:35:32.787863+00:00",
   "last_run": {
     "checked_repositories": 9,
-    "completed_at": "2026-12-28T23:31:22.246456+00:00",
+    "completed_at": "2026-12-28T23:35:32.787863+00:00",
     "errors": [],
     "event": "workflow_dispatch",
     "notifications_sent": 0,
-    "run_id": "52408917763",
-    "started_at": "2026-12-28T23:31:19.570339+00:00",
+    "run_id": "52409368271",
+    "started_at": "2026-12-28T23:35:27.343510+00:00",
     "updates_processed": 0
   },
   "release_watch": {
     "itsPLK/ps5-payload-manager": {
       "501613630": {
-        "body": "",
-        "body_length": 0,
-        "bullets": [],
-        "digest": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "body": "rebuilt with latest sdk fw 14.42 support how to update you do not need to manually download or replace your original pldmgr.elf file simply install the update directly within the payload manager app from the repository the updated version will automatically launch on every subsequent startup, regardless of whether you load the old or new .elf file initially",
+        "body_length": 359,
+        "bullets": [
+          "rebuilt with latest sdk fw 14.42 support"
+        ],
+        "digest": "9ed62dc964f9031a98d658b1dc46ba4835d3e54cadcbfafe1f3e2b706c0291f3",
         "eligible": true,
         "fingerprint_version": 2,
         "message_id": 242,
-        "notified": false,
-        "pending": {
-          "digest": "9ed62dc964f9031a98d658b1dc46ba4835d3e54cadcbfafe1f3e2b706c0291f3",
-          "first_seen": 1798500681.0368807
-        }
+        "notified": true
       }
     },
     "zefie/ps5-app-dumper": {
