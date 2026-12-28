@@ -1,15 +1,15 @@
 {
   "commands_menu_configured": true,
   "commands_menu_scope_cleared": true,
-  "last_heartbeat": "2026-12-27T23:13:24.618860+00:00",
+  "last_heartbeat": "2026-12-28T20:51:26.026446+00:00",
   "last_run": {
     "checked_repositories": 9,
-    "completed_at": "2026-12-27T23:13:24.618860+00:00",
+    "completed_at": "2026-12-28T20:51:26.026446+00:00",
     "errors": [],
     "event": "workflow_dispatch",
     "notifications_sent": 1,
-    "run_id": "52186444722",
-    "started_at": "2026-12-27T23:13:19.538560+00:00",
+    "run_id": "52383029525",
+    "started_at": "2026-12-28T20:51:20.125391+00:00",
     "updates_processed": 0
   },
   "release_watch": {
@@ -71,6 +71,23 @@
         "eligible": true,
         "fingerprint_version": 2,
         "message_id": 240,
+        "notified": false
+      },
+      "501454613": {
+        "body": "new partial support for 14.42 can fully dump ps4 backups cannot fully dump ps5 backups will decrypt all but eboot.bin a warning is displayed for 14.42 users known issues gta vi crashed a 14.40 console every time while decrypting eboot.bin. repeated crashes have forced some people on 14.42 to reset their consoles, so please don t keep retrying a dump that crashes stopping a dump or using the queue has been reported to crash the console on 14.40, i was not able to reproduce this on 14.10",
+        "body_length": 490,
+        "bullets": [
+          "partial support for 14.42",
+          "can fully dump ps4 backups",
+          "cannot fully dump ps5 backups will decrypt all but eboot.bin",
+          "a warning is displayed for 14.42 users",
+          "gta vi crashed a 14.40 console every time while decrypting eboot.bin. repeated crashes have forced some people on 14.42 to reset their consoles, so please don t keep retrying a dump that crashes",
+          "stopping a dump or using the queue has been reported to crash the console on 14.40, i was not able to reproduce this on 14.10"
+        ],
+        "digest": "172aa21558a8f9d147011816efcebca01b81a25c1125e88461e352ce2c98efd3",
+        "eligible": true,
+        "fingerprint_version": 2,
+        "message_id": 241,
         "notified": false
       }
     }
@@ -233,7 +250,8 @@
       "499511162",
       "499019369",
       "499971195",
-      "500109770"
+      "500109770",
+      "501454613"
     ]
   },
   "ru_translation_enabled_notice": true,
