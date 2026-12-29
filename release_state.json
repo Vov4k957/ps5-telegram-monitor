@@ -1,15 +1,15 @@
 {
   "commands_menu_configured": true,
   "commands_menu_scope_cleared": true,
-  "last_heartbeat": "2026-12-29T20:25:33.614362+00:00",
+  "last_heartbeat": "2026-12-29T23:13:36.516718+00:00",
   "last_run": {
     "checked_repositories": 8,
-    "completed_at": "2026-12-29T20:25:33.614362+00:00",
+    "completed_at": "2026-12-29T23:13:36.516718+00:00",
     "errors": [],
     "event": "workflow_dispatch",
     "notifications_sent": 0,
-    "run_id": "52606664180",
-    "started_at": "2026-12-29T20:25:30.622596+00:00",
+    "run_id": "52634583284",
+    "started_at": "2026-12-29T23:13:33.524019+00:00",
     "updates_processed": 0
   },
   "release_watch": {
@@ -47,18 +47,6 @@
       }
     },
     "zefie/ps5-app-dumper": {
-      "500109770": {
-        "body": "features add smb mount support to dump directly to smb shares",
-        "body_length": 61,
-        "bullets": [
-          "add smb mount support to dump directly to smb shares"
-        ],
-        "digest": "1dd656146c3214d3a822780ee60fc5519c11c0bbee76599c5ec2f3fc3ed41af4",
-        "eligible": true,
-        "fingerprint_version": 2,
-        "message_id": 240,
-        "notified": false
-      },
       "501454613": {
         "body": "new partial support for 14.42 can fully dump ps4 backups cannot fully dump ps5 backups will decrypt all but eboot.bin a warning is displayed for 14.42 users known issues gta vi crashed a 14.40 console every time while decrypting eboot.bin. repeated crashes have forced some people on 14.42 to reset their consoles, so please don t keep retrying a dump that crashes stopping a dump or using the queue has been reported to crash the console on 14.40, i was not able to reproduce this on 14.10 only fully tested on 14.10, everything else is a handful of reports",
         "body_length": 558,
