@@ -1,18 +1,30 @@
 {
   "commands_menu_configured": true,
   "commands_menu_scope_cleared": true,
-  "last_heartbeat": "2026-12-29T00:36:27.443272+00:00",
+  "last_heartbeat": "2026-12-29T09:06:28.465248+00:00",
   "last_run": {
     "checked_repositories": 9,
-    "completed_at": "2026-12-29T00:36:27.443272+00:00",
+    "completed_at": "2026-12-29T09:06:28.465248+00:00",
     "errors": [],
     "event": "workflow_dispatch",
-    "notifications_sent": 0,
-    "run_id": "52418213111",
-    "started_at": "2026-12-29T00:36:23.052815+00:00",
+    "notifications_sent": 1,
+    "run_id": "52487671551",
+    "started_at": "2026-12-29T09:06:23.345948+00:00",
     "updates_processed": 0
   },
   "release_watch": {
+    "dviree/overdrivedebrid": {
+      "502122251": {
+        "body": "myluxy overdrive 1.1.0 with torbox and premiumize. build of 9d5434f7b4082cdc61348edc2b742700f04e22b1",
+        "body_length": 100,
+        "bullets": [],
+        "digest": "bb9b9d15c3aff4771e732f9c624d7f448596feeca7798ec2df2db4702c387870",
+        "eligible": true,
+        "fingerprint_version": 2,
+        "message_id": 246,
+        "notified": false
+      }
+    },
     "itsPLK/ps5-payload-manager": {
       "501613630": {
         "body": "rebuilt with latest sdk fw 14.42 support how to update you do not need to manually download or replace your original pldmgr.elf file simply install the update directly within the payload manager app from the repository the updated version will automatically launch on every subsequent startup, regardless of whether you load the old or new .elf file initially",
@@ -199,7 +211,8 @@
       "421712671",
       "419847640",
       "418101013",
-      "417456540"
+      "417456540",
+      "502122251"
     ],
     "itsPLK/ps5-payload-manager": [
       "417340345",
