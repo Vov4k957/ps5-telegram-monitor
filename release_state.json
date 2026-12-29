@@ -1,15 +1,15 @@
 {
   "commands_menu_configured": true,
   "commands_menu_scope_cleared": true,
-  "last_heartbeat": "2026-12-28T23:35:32.787863+00:00",
+  "last_heartbeat": "2026-12-29T00:13:19.345661+00:00",
   "last_run": {
     "checked_repositories": 9,
-    "completed_at": "2026-12-28T23:35:32.787863+00:00",
+    "completed_at": "2026-12-29T00:13:19.345661+00:00",
     "errors": [],
     "event": "workflow_dispatch",
-    "notifications_sent": 0,
-    "run_id": "52409368271",
-    "started_at": "2026-12-28T23:35:27.343510+00:00",
+    "notifications_sent": 1,
+    "run_id": "52414112119",
+    "started_at": "2026-12-29T00:13:14.090868+00:00",
     "updates_processed": 0
   },
   "release_watch": {
@@ -25,6 +25,22 @@
         "fingerprint_version": 2,
         "message_id": 242,
         "notified": true
+      }
+    },
+    "itsPLK/ps5-webkit-autoloader": {
+      "501650812": {
+        "body": "downloads ps5 installer payload file: webkit-autoloader-installer v0.9.1.elf linux macos wsl installer-host file: webkit-autoloader-host v0.9.1.py windows installer-host file: webkit-autoloader-host v0.9.1.exe",
+        "body_length": 209,
+        "bullets": [
+          "ps5 installer payload file: webkit-autoloader-installer v0.9.1.elf",
+          "linux macos wsl installer-host file: webkit-autoloader-host v0.9.1.py",
+          "windows installer-host file: webkit-autoloader-host v0.9.1.exe"
+        ],
+        "digest": "5cf75422996e7e52ce680056da71be2a3175b87157bc5d040968d8ec076a7abf",
+        "eligible": true,
+        "fingerprint_version": 2,
+        "message_id": 244,
+        "notified": false
       }
     },
     "zefie/ps5-app-dumper": {
@@ -254,7 +270,8 @@
       "368280485",
       "366798722",
       "472688763",
-      "476783960"
+      "476783960",
+      "501650812"
     ],
     "owendswang/ps5-aria2": [
       "403774307",
