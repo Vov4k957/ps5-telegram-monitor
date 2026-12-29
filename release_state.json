@@ -1,30 +1,18 @@
 {
   "commands_menu_configured": true,
   "commands_menu_scope_cleared": true,
-  "last_heartbeat": "2026-12-29T09:06:28.465248+00:00",
+  "last_heartbeat": "2026-12-29T10:05:31.510798+00:00",
   "last_run": {
-    "checked_repositories": 9,
-    "completed_at": "2026-12-29T09:06:28.465248+00:00",
+    "checked_repositories": 8,
+    "completed_at": "2026-12-29T10:05:31.510798+00:00",
     "errors": [],
     "event": "workflow_dispatch",
-    "notifications_sent": 1,
-    "run_id": "52487671551",
-    "started_at": "2026-12-29T09:06:23.345948+00:00",
+    "notifications_sent": 0,
+    "run_id": "52497301437",
+    "started_at": "2026-12-29T10:05:28.218533+00:00",
     "updates_processed": 0
   },
   "release_watch": {
-    "dviree/overdrivedebrid": {
-      "502122251": {
-        "body": "myluxy overdrive 1.1.0 with torbox and premiumize. build of 9d5434f7b4082cdc61348edc2b742700f04e22b1",
-        "body_length": 100,
-        "bullets": [],
-        "digest": "bb9b9d15c3aff4771e732f9c624d7f448596feeca7798ec2df2db4702c387870",
-        "eligible": true,
-        "fingerprint_version": 2,
-        "message_id": 246,
-        "notified": false
-      }
-    },
     "itsPLK/ps5-payload-manager": {
       "501613630": {
         "body": "rebuilt with latest sdk fw 14.42 support how to update you do not need to manually download or replace your original pldmgr.elf file simply install the update directly within the payload manager app from the repository the updated version will automatically launch on every subsequent startup, regardless of whether you load the old or new .elf file initially",
@@ -186,33 +174,6 @@
       "401452979",
       "487867661",
       "495993407"
-    ],
-    "dviree/overdrivedebrid": [
-      "437455487",
-      "437442904",
-      "430786574",
-      "430780809",
-      "430778567",
-      "430182921",
-      "430179679",
-      "429216990",
-      "429208146",
-      "428980065",
-      "428907496",
-      "428899218",
-      "425157404",
-      "425135576",
-      "425126228",
-      "423174172",
-      "423026696",
-      "422688966",
-      "422685542",
-      "422680700",
-      "421712671",
-      "419847640",
-      "418101013",
-      "417456540",
-      "502122251"
     ],
     "itsPLK/ps5-payload-manager": [
       "417340345",
