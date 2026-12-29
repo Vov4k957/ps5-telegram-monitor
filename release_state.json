@@ -1,15 +1,15 @@
 {
   "commands_menu_configured": true,
   "commands_menu_scope_cleared": true,
-  "last_heartbeat": "2026-12-29T00:17:24.220928+00:00",
+  "last_heartbeat": "2026-12-29T00:20:42.940332+00:00",
   "last_run": {
     "checked_repositories": 9,
-    "completed_at": "2026-12-29T00:17:24.220928+00:00",
+    "completed_at": "2026-12-29T00:20:42.940332+00:00",
     "errors": [],
     "event": "workflow_dispatch",
     "notifications_sent": 0,
-    "run_id": "52415542787",
-    "started_at": "2026-12-29T00:17:19.298354+00:00",
+    "run_id": "52415990451",
+    "started_at": "2026-12-29T00:20:36.181714+00:00",
     "updates_processed": 0
   },
   "release_watch": {
@@ -29,22 +29,21 @@
     },
     "itsPLK/ps5-webkit-autoloader": {
       "501650812": {
-        "body": "downloads ps5 installer payload file: webkit-autoloader-installer v0.9.1.elf linux macos wsl installer-host file: webkit-autoloader-host v0.9.1.py windows installer-host file: webkit-autoloader-host v0.9.1.exe",
-        "body_length": 209,
+        "body": "changed faster elf loading : stage the elf with bulk writes instead of per-word writes. thanks to rdmrocha dependencies updated ps5-elfldr to v0.28.1 updated ps5-unified-autoloader to v0.1.9, including payload manager v0.6.7 downloads ps5 installer payload file: webkit-autoloader-installer v0.9.1.elf linux macos wsl installer-host file: webkit-autoloader-host v0.9.1.py windows installer-host file: webkit-autoloader-host v0.9.1.exe",
+        "body_length": 434,
         "bullets": [
+          "faster elf loading : stage the elf with bulk writes instead of per-word writes. thanks to rdmrocha",
+          "updated ps5-elfldr to v0.28.1",
+          "updated ps5-unified-autoloader to v0.1.9, including payload manager v0.6.7",
           "ps5 installer payload file: webkit-autoloader-installer v0.9.1.elf",
           "linux macos wsl installer-host file: webkit-autoloader-host v0.9.1.py",
           "windows installer-host file: webkit-autoloader-host v0.9.1.exe"
         ],
-        "digest": "5cf75422996e7e52ce680056da71be2a3175b87157bc5d040968d8ec076a7abf",
+        "digest": "33751588695a801000ef2e5ac2c9f58ad5b2162d5f02248ef247419fa7f1f685",
         "eligible": true,
         "fingerprint_version": 2,
         "message_id": 244,
-        "notified": false,
-        "pending": {
-          "digest": "33751588695a801000ef2e5ac2c9f58ad5b2162d5f02248ef247419fa7f1f685",
-          "first_seen": 1798503442.9322324
-        }
+        "notified": true
       }
     },
     "zefie/ps5-app-dumper": {
