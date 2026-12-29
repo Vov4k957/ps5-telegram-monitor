@@ -1,15 +1,15 @@
 {
   "commands_menu_configured": true,
   "commands_menu_scope_cleared": true,
-  "last_heartbeat": "2026-12-29T12:10:50.926540+00:00",
+  "last_heartbeat": "2026-12-29T20:25:33.614362+00:00",
   "last_run": {
     "checked_repositories": 8,
-    "completed_at": "2026-12-29T12:10:50.926540+00:00",
+    "completed_at": "2026-12-29T20:25:33.614362+00:00",
     "errors": [],
     "event": "workflow_dispatch",
     "notifications_sent": 0,
-    "run_id": "52517619148",
-    "started_at": "2026-12-29T12:10:48.499989+00:00",
+    "run_id": "52606664180",
+    "started_at": "2026-12-29T20:25:30.622596+00:00",
     "updates_processed": 0
   },
   "release_watch": {
@@ -47,20 +47,6 @@
       }
     },
     "zefie/ps5-app-dumper": {
-      "499971195": {
-        "body": "attempt to fix playgo issues with certain titles add unrecommended check free space option ini only for testing warning: fully filling your console storage may force you into having to factory reset, test with a usb! you have been warned",
-        "body_length": 237,
-        "bullets": [
-          "attempt to fix playgo issues with certain titles",
-          "add unrecommended check free space option ini only for testing",
-          "warning: fully filling your console storage may force you into having to factory reset, test with a usb! you have been warned"
-        ],
-        "digest": "15ebf8f15229df83ff31fc902780db3b4501bc75978dce42be5664260eefb093",
-        "eligible": true,
-        "fingerprint_version": 2,
-        "message_id": 239,
-        "notified": false
-      },
       "500109770": {
         "body": "features add smb mount support to dump directly to smb shares",
         "body_length": 61,
