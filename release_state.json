@@ -1,15 +1,15 @@
 {
   "commands_menu_configured": true,
   "commands_menu_scope_cleared": true,
-  "last_heartbeat": "2026-12-29T10:05:31.510798+00:00",
+  "last_heartbeat": "2026-12-29T12:10:50.926540+00:00",
   "last_run": {
     "checked_repositories": 8,
-    "completed_at": "2026-12-29T10:05:31.510798+00:00",
+    "completed_at": "2026-12-29T12:10:50.926540+00:00",
     "errors": [],
     "event": "workflow_dispatch",
     "notifications_sent": 0,
-    "run_id": "52497301437",
-    "started_at": "2026-12-29T10:05:28.218533+00:00",
+    "run_id": "52517619148",
+    "started_at": "2026-12-29T12:10:48.499989+00:00",
     "updates_processed": 0
   },
   "release_watch": {
@@ -47,21 +47,6 @@
       }
     },
     "zefie/ps5-app-dumper": {
-      "499511162": {
-        "body": "fixes for dumping ps4 games with settings i didn t test added 14.40 thanks to nick-cfw more testing to be done for 14.00, thanks for all the help so far conzzah 1 unfortunately this method is reported to crash on 14.42 during decryption, so it was likely fixed. no support for 14.42",
-        "body_length": 282,
-        "bullets": [
-          "fixes for dumping ps4 games with settings i didn t test",
-          "added 14.40 thanks to nick-cfw",
-          "more testing to be done for 14.00, thanks for all the help so far conzzah 1",
-          "unfortunately this method is reported to crash on 14.42 during decryption, so it was likely fixed. no support for 14.42"
-        ],
-        "digest": "e81482e7a2477ada5e506cdc4a901df24a204ee46645d9520aef2fbefe3b8008",
-        "eligible": false,
-        "fingerprint_version": 2,
-        "message_id": null,
-        "notified": false
-      },
       "499971195": {
         "body": "attempt to fix playgo issues with certain titles add unrecommended check free space option ini only for testing warning: fully filling your console storage may force you into having to factory reset, test with a usb! you have been warned",
         "body_length": 237,
