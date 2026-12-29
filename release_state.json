@@ -1,15 +1,15 @@
 {
   "commands_menu_configured": true,
   "commands_menu_scope_cleared": true,
-  "last_heartbeat": "2026-12-29T00:13:19.345661+00:00",
+  "last_heartbeat": "2026-12-29T00:17:24.220928+00:00",
   "last_run": {
     "checked_repositories": 9,
-    "completed_at": "2026-12-29T00:13:19.345661+00:00",
+    "completed_at": "2026-12-29T00:17:24.220928+00:00",
     "errors": [],
     "event": "workflow_dispatch",
-    "notifications_sent": 1,
-    "run_id": "52414112119",
-    "started_at": "2026-12-29T00:13:14.090868+00:00",
+    "notifications_sent": 0,
+    "run_id": "52415542787",
+    "started_at": "2026-12-29T00:17:19.298354+00:00",
     "updates_processed": 0
   },
   "release_watch": {
@@ -40,7 +40,11 @@
         "eligible": true,
         "fingerprint_version": 2,
         "message_id": 244,
-        "notified": false
+        "notified": false,
+        "pending": {
+          "digest": "33751588695a801000ef2e5ac2c9f58ad5b2162d5f02248ef247419fa7f1f685",
+          "first_seen": 1798503442.9322324
+        }
       }
     },
     "zefie/ps5-app-dumper": {
