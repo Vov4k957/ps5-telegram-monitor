@@ -1,15 +1,15 @@
 {
   "commands_menu_configured": true,
   "commands_menu_scope_cleared": true,
-  "last_heartbeat": "2026-12-29T23:13:36.516718+00:00",
+  "last_heartbeat": "2026-12-30T00:39:26.298549+00:00",
   "last_run": {
     "checked_repositories": 8,
-    "completed_at": "2026-12-29T23:13:36.516718+00:00",
+    "completed_at": "2026-12-30T00:39:26.298549+00:00",
     "errors": [],
     "event": "workflow_dispatch",
-    "notifications_sent": 0,
-    "run_id": "52634583284",
-    "started_at": "2026-12-29T23:13:33.524019+00:00",
+    "notifications_sent": 1,
+    "run_id": "52647607243",
+    "started_at": "2026-12-30T00:39:20.378158+00:00",
     "updates_processed": 0
   },
   "release_watch": {
@@ -63,6 +63,25 @@
         "eligible": true,
         "fingerprint_version": 2,
         "message_id": 241,
+        "notified": false
+      },
+      "503232481": {
+        "body": "new v2.10.4 added m.2 mnt ext1 destination support 8 previous v2.10.3 partial support for 14.42 can fully dump ps4 backups cannot fully dump ps5 backups will decrypt all but eboot.bin a warning is displayed for 14.42 users known issues gta vi crashed a 14.40 console every time while decrypting eboot.bin. repeated crashes have forced some people on 14.42 to reset their consoles, so please don t keep retrying a dump that crashes stopping a dump or using the queue has been reported to crash the console on 14.40, i was not able to reproduce this on 14.10 only fully tested on 14.10, everything else is a handful of reports",
+        "body_length": 624,
+        "bullets": [
+          "added m.2 mnt ext1 destination support 8",
+          "partial support for 14.42",
+          "can fully dump ps4 backups",
+          "cannot fully dump ps5 backups will decrypt all but eboot.bin",
+          "a warning is displayed for 14.42 users",
+          "gta vi crashed a 14.40 console every time while decrypting eboot.bin. repeated crashes have forced some people on 14.42 to reset their consoles, so please don t keep retrying a dump that crashes",
+          "stopping a dump or using the queue has been reported to crash the console on 14.40, i was not able to reproduce this on 14.10",
+          "only fully tested on 14.10, everything else is a handful of reports"
+        ],
+        "digest": "05354d3634ab53ef5738fa1448bb57d00b4613cd5c8e3435b1cf06c43f6704bd",
+        "eligible": true,
+        "fingerprint_version": 2,
+        "message_id": 249,
         "notified": false
       }
     }
@@ -202,7 +221,8 @@
       "499019369",
       "499971195",
       "500109770",
-      "501454613"
+      "501454613",
+      "503232481"
     ]
   },
   "ru_translation_enabled_notice": true,
