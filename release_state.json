@@ -1,32 +1,18 @@
 {
   "commands_menu_configured": true,
   "commands_menu_scope_cleared": true,
-  "last_heartbeat": "2026-12-30T20:51:22.543417+00:00",
+  "last_heartbeat": "2026-12-30T23:29:38.923411+00:00",
   "last_run": {
     "checked_repositories": 8,
-    "completed_at": "2026-12-30T20:51:22.543417+00:00",
+    "completed_at": "2026-12-30T23:29:38.923411+00:00",
     "errors": [],
     "event": "workflow_dispatch",
     "notifications_sent": 0,
-    "run_id": "52837502255",
-    "started_at": "2026-12-30T20:51:19.937217+00:00",
+    "run_id": "52862222735",
+    "started_at": "2026-12-30T23:29:35.780525+00:00",
     "updates_processed": 0
   },
   "release_watch": {
-    "itsPLK/ps5-payload-manager": {
-      "501613630": {
-        "body": "rebuilt with latest sdk fw 14.42 support how to update you do not need to manually download or replace your original pldmgr.elf file simply install the update directly within the payload manager app from the repository the updated version will automatically launch on every subsequent startup, regardless of whether you load the old or new .elf file initially",
-        "body_length": 359,
-        "bullets": [
-          "rebuilt with latest sdk fw 14.42 support"
-        ],
-        "digest": "9ed62dc964f9031a98d658b1dc46ba4835d3e54cadcbfafe1f3e2b706c0291f3",
-        "eligible": true,
-        "fingerprint_version": 2,
-        "message_id": 242,
-        "notified": true
-      }
-    },
     "itsPLK/ps5-webkit-autoloader": {
       "501650812": {
         "body": "changed faster elf loading : stage the elf with bulk writes instead of per-word writes. thanks to rdmrocha dependencies updated ps5-elfldr to v0.28.1 updated ps5-unified-autoloader to v0.1.9, including payload manager v0.6.7 downloads ps5 installer payload file: webkit-autoloader-installer v0.9.1.elf linux macos wsl installer-host file: webkit-autoloader-host v0.9.1.py windows installer-host file: webkit-autoloader-host v0.9.1.exe",
