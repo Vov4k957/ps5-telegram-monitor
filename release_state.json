@@ -1,37 +1,18 @@
 {
   "commands_menu_configured": true,
   "commands_menu_scope_cleared": true,
-  "last_heartbeat": "2026-12-30T23:29:38.923411+00:00",
+  "last_heartbeat": "2026-12-31T00:12:24.792298+00:00",
   "last_run": {
     "checked_repositories": 8,
-    "completed_at": "2026-12-30T23:29:38.923411+00:00",
+    "completed_at": "2026-12-31T00:12:24.792298+00:00",
     "errors": [],
     "event": "workflow_dispatch",
     "notifications_sent": 0,
-    "run_id": "52862222735",
-    "started_at": "2026-12-30T23:29:35.780525+00:00",
+    "run_id": "52868357570",
+    "started_at": "2026-12-31T00:12:22.324688+00:00",
     "updates_processed": 0
   },
   "release_watch": {
-    "itsPLK/ps5-webkit-autoloader": {
-      "501650812": {
-        "body": "changed faster elf loading : stage the elf with bulk writes instead of per-word writes. thanks to rdmrocha dependencies updated ps5-elfldr to v0.28.1 updated ps5-unified-autoloader to v0.1.9, including payload manager v0.6.7 downloads ps5 installer payload file: webkit-autoloader-installer v0.9.1.elf linux macos wsl installer-host file: webkit-autoloader-host v0.9.1.py windows installer-host file: webkit-autoloader-host v0.9.1.exe",
-        "body_length": 434,
-        "bullets": [
-          "faster elf loading : stage the elf with bulk writes instead of per-word writes. thanks to rdmrocha",
-          "updated ps5-elfldr to v0.28.1",
-          "updated ps5-unified-autoloader to v0.1.9, including payload manager v0.6.7",
-          "ps5 installer payload file: webkit-autoloader-installer v0.9.1.elf",
-          "linux macos wsl installer-host file: webkit-autoloader-host v0.9.1.py",
-          "windows installer-host file: webkit-autoloader-host v0.9.1.exe"
-        ],
-        "digest": "33751588695a801000ef2e5ac2c9f58ad5b2162d5f02248ef247419fa7f1f685",
-        "eligible": true,
-        "fingerprint_version": 2,
-        "message_id": 244,
-        "notified": true
-      }
-    },
     "zefie/ps5-app-dumper": {
       "503232481": {
         "body": "new v2.10.4 added m.2 mnt ext1 destination support 8 tested on v14.10 with a ps5 dump previous v2.10.3 partial support for 14.42 can fully dump ps4 backups cannot fully dump ps5 backups will decrypt all but eboot.bin a warning is displayed for 14.42 users known issues gta vi crashed a 14.40 console every time while decrypting eboot.bin. repeated crashes have forced some people on 14.42 to reset their consoles, so please don t keep retrying a dump that crashes stopping a dump or using the queue has been reported to crash the console on 14.40, i was not able to reproduce this on 14.10 only fully tested on 14.10, everything else is a handful of reports",
