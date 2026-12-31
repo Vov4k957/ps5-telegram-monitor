@@ -1,15 +1,15 @@
 {
   "commands_menu_configured": true,
   "commands_menu_scope_cleared": true,
-  "last_heartbeat": "2026-12-31T00:12:24.792298+00:00",
+  "last_heartbeat": "2026-12-31T06:34:30.908739+00:00",
   "last_run": {
     "checked_repositories": 8,
-    "completed_at": "2026-12-31T00:12:24.792298+00:00",
+    "completed_at": "2026-12-31T06:34:30.908739+00:00",
     "errors": [],
     "event": "workflow_dispatch",
-    "notifications_sent": 0,
-    "run_id": "52868357570",
-    "started_at": "2026-12-31T00:12:22.324688+00:00",
+    "notifications_sent": 1,
+    "run_id": "52916741036",
+    "started_at": "2026-12-31T06:34:21.408484+00:00",
     "updates_processed": 0
   },
   "release_watch": {
@@ -31,6 +31,32 @@
         "eligible": true,
         "fingerprint_version": 2,
         "message_id": 249,
+        "notified": false
+      },
+      "505000349": {
+        "body": "new v2.10.5 playgo fixes from nullpager and a-llm now packs unlock-only dlc from your console s entitlements db tested dumping ps4 game on 14.10, but haven t tested installing it back, can be disabled if it causes problems in other fw versions new option to dump directly to fpkg experimental, tested on 14.10 with ps4 disc game, and ps5 astro s playroom direct to fpkg reduces the amount of space needed, since it recompresses on the fly fpkg and its updates dlc are ready to install via your favorite backup manager without conversion however, fpkg is much slower to dump, due to compression, signing, hashing, and verifying previous added m.2 mnt ext1 destination support 8 tested on v14.10 with a ps5 dump partial support for 14.42 can fully dump ps4 backups cannot fully dump ps5 backups will decrypt all but eboot.bin a warning is displayed for 14.42 users added smb mount support to dump directly to smb shares known issues still gta vi crashed a 14.40 console every time while decrypting eboot.bin. repeated crashes have forced some people on 14.42 to reset their consoles, so please don t keep retrying a dump that crashes stopping a dump or using the queue has been reported to crash the console on 14.40, i was not able to reproduce this on 14.10 only fully tested on 14.10, everything else is a handful of reports",
+        "body_length": 1325,
+        "bullets": [
+          "playgo fixes from nullpager and a-llm",
+          "now packs unlock-only dlc from your console s entitlements db tested dumping ps4 game on 14.10, but haven t tested installing it back, can be disabled if it causes problems in other fw versions",
+          "new option to dump directly to fpkg experimental, tested on 14.10 with ps4 disc game, and ps5 astro s playroom",
+          "direct to fpkg reduces the amount of space needed, since it recompresses on the fly",
+          "fpkg and its updates dlc are ready to install via your favorite backup manager without conversion",
+          "however, fpkg is much slower to dump, due to compression, signing, hashing, and verifying",
+          "added m.2 mnt ext1 destination support 8 tested on v14.10 with a ps5 dump",
+          "partial support for 14.42",
+          "can fully dump ps4 backups",
+          "cannot fully dump ps5 backups will decrypt all but eboot.bin",
+          "a warning is displayed for 14.42 users",
+          "added smb mount support to dump directly to smb shares",
+          "gta vi crashed a 14.40 console every time while decrypting eboot.bin. repeated crashes have forced some people on 14.42 to reset their consoles, so please don t keep retrying a dump that crashes",
+          "stopping a dump or using the queue has been reported to crash the console on 14.40, i was not able to reproduce this on 14.10",
+          "only fully tested on 14.10, everything else is a handful of reports"
+        ],
+        "digest": "8c6b97e1abb7d9da308910e648cbc9507ce6f925523ce25d11680d79e6ec53c2",
+        "eligible": true,
+        "fingerprint_version": 2,
+        "message_id": 250,
         "notified": false
       }
     }
@@ -171,7 +197,8 @@
       "499971195",
       "500109770",
       "501454613",
-      "503232481"
+      "503232481",
+      "505000349"
     ]
   },
   "ru_translation_enabled_notice": true,
