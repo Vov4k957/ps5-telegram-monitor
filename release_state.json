@@ -1,15 +1,15 @@
 {
   "commands_menu_configured": true,
   "commands_menu_scope_cleared": true,
-  "last_heartbeat": "2027-01-01T03:45:45.212316+00:00",
+  "last_heartbeat": "2027-01-01T21:19:40.523414+00:00",
   "last_run": {
     "checked_repositories": 8,
-    "completed_at": "2027-01-01T03:45:45.212316+00:00",
+    "completed_at": "2027-01-01T21:19:40.523414+00:00",
     "errors": [],
     "event": "workflow_dispatch",
-    "notifications_sent": 0,
-    "run_id": "53084079468",
-    "started_at": "2027-01-01T03:45:33.755501+00:00",
+    "notifications_sent": 1,
+    "run_id": "53201222955",
+    "started_at": "2027-01-01T21:19:35.504896+00:00",
     "updates_processed": 0
   },
   "release_watch": {
@@ -42,6 +42,43 @@
         "fingerprint_version": 2,
         "message_id": 250,
         "notified": true
+      },
+      "506913820": {
+        "body": "new v2.10.7 unlock-only dlc improvements they now get their small fpkg with folder dumps too, not just in fpkg mode saved in game - id dlc next to the dump dlc counts and the dump dlc list now include unlock-only dlc you own, even if it isn t installed dump dlc now works when none of the game s dlc is mounted the setting is now none or licensed default dlc with files that isn t mounted is now named in a warning, instead of being skipped silently fixed ps4 base game and update dumps showed the same size 15 ps4 games without trophies were logged as some could not be copied even though the dump was fine, and couldn t be resumed if decryption was interrupted ps4 fpkgs now keep the game s own playgo chunks, as some games may wait for them long names of unlock-only dlc are no longer cut off at 40 characters notes folder dumps now read your console s license db by default read only . set unlock-only dlc to none if it causes problems on your firmware if a dlc is reported as not mounted, open the part of the game that uses it, then use dump dlc if a ps4 fpkg made with an older version gets stuck waiting for data, dump it again with the current version the fpkg packer is built from a modified ps5 dump forge gpl-3.0-or-later ; its source is available here there is no v2.10.5, it was skipped due to a technical error previous playgo fixes from nullpager and a-llm v2.10.6 dump directly to fpkg experimental, tested on 14.10 , up to 128 dlc per game v2.10.6 added m.2 mnt ext1 destination support 8 tested on v14.10 with a ps5 dump v2.10.4 partial support for 14.42 v2.10.3 can fully dump ps4 backups cannot fully dump ps5 backups will decrypt all but eboot.bin a warning is displayed for 14.42 users added smb mount support to dump directly to smb shares v2.10.2 known issues still gta vi crashed a 14.40 console every time while decrypting eboot.bin. repeated crashes have forced some people on 14.42 to reset their consoles, so please don t keep retrying a dump that crashes stopping a dump or using the queue has been reported to crash the console on 14.40, i was not able to reproduce this on 14.10 only fully tested on 14.10, everything else is a handful of reports",
+        "body_length": 2179,
+        "bullets": [
+          "unlock-only dlc improvements",
+          "they now get their small fpkg with folder dumps too, not just in fpkg mode saved in game - id dlc next to the dump",
+          "dlc counts and the dump dlc list now include unlock-only dlc you own, even if it isn t installed",
+          "dump dlc now works when none of the game s dlc is mounted",
+          "the setting is now none or licensed default",
+          "dlc with files that isn t mounted is now named in a warning, instead of being skipped silently",
+          "ps4 base game and update dumps showed the same size 15",
+          "ps4 games without trophies were logged as some could not be copied even though the dump was fine, and couldn t be resumed if decryption was interrupted",
+          "ps4 fpkgs now keep the game s own playgo chunks, as some games may wait for them",
+          "long names of unlock-only dlc are no longer cut off at 40 characters",
+          "folder dumps now read your console s license db by default read only . set unlock-only dlc to none if it causes problems on your firmware",
+          "if a dlc is reported as not mounted, open the part of the game that uses it, then use dump dlc",
+          "if a ps4 fpkg made with an older version gets stuck waiting for data, dump it again with the current version",
+          "the fpkg packer is built from a modified ps5 dump forge gpl-3.0-or-later ; its source is available here",
+          "there is no v2.10.5, it was skipped due to a technical error",
+          "playgo fixes from nullpager and a-llm v2.10.6",
+          "dump directly to fpkg experimental, tested on 14.10 , up to 128 dlc per game v2.10.6",
+          "added m.2 mnt ext1 destination support 8 tested on v14.10 with a ps5 dump v2.10.4",
+          "partial support for 14.42 v2.10.3",
+          "can fully dump ps4 backups",
+          "cannot fully dump ps5 backups will decrypt all but eboot.bin",
+          "a warning is displayed for 14.42 users",
+          "added smb mount support to dump directly to smb shares v2.10.2",
+          "gta vi crashed a 14.40 console every time while decrypting eboot.bin. repeated crashes have forced some people on 14.42 to reset their consoles, so please don t keep retrying a dump that crashes",
+          "stopping a dump or using the queue has been reported to crash the console on 14.40, i was not able to reproduce this on 14.10",
+          "only fully tested on 14.10, everything else is a handful of reports"
+        ],
+        "digest": "0f5a194f38d90387070c1b4b1940ee47c0696e62823c5c45501e55358a193c3a",
+        "eligible": true,
+        "fingerprint_version": 2,
+        "message_id": 252,
+        "notified": false
       }
     }
   },
@@ -182,7 +219,8 @@
       "500109770",
       "501454613",
       "503232481",
-      "505000349"
+      "505000349",
+      "506913820"
     ]
   },
   "ru_translation_enabled_notice": true,
